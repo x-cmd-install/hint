@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5718272,
       "digest": null,
-      "download_count": 73,
+      "download_count": 74,
       "created_at": "2019-10-03T01:24:41Z",
       "updated_at": "2019-10-03T01:24:42Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a2bb97db29ed6e436dc7757b87bc227fa87edffa.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5724413,
       "digest": null,
-      "download_count": 71,
+      "download_count": 72,
       "created_at": "2019-10-08T21:54:52Z",
       "updated_at": "2019-10-08T21:54:52Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d6fbf1b7bc2cc34fe6d10c0a522b883ded264e54.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5201265,
       "digest": null,
-      "download_count": 60,
+      "download_count": 62,
       "created_at": "2019-10-09T23:16:45Z",
       "updated_at": "2019-10-09T23:16:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ab14e80a7c6fc63c1e4c17ac57ef16c710549587.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3701017,
       "digest": null,
-      "download_count": 64,
+      "download_count": 65,
       "created_at": "2019-10-12T07:36:56Z",
       "updated_at": "2019-10-12T07:36:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f9bbd3b6e6b4b8be55de3aac2f150e48c3a0b0d2.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 5718471,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-10-12T09:32:45Z",
       "updated_at": "2019-10-12T09:32:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a1b619b18b873da1cd16ae8565bbe5f461ce5d79.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5718989,
       "digest": null,
-      "download_count": 63,
+      "download_count": 65,
       "created_at": "2019-10-12T10:06:08Z",
       "updated_at": "2019-10-12T10:06:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cdaa672fb1ad081ee224aa339d2a48d468259061.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 8574193,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-10-14T19:05:37Z",
       "updated_at": "2019-10-14T19:05:38Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/29dad03a86fe485b486c01b6c35c4d17fd5be952.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 7997916,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-10-14T23:05:36Z",
       "updated_at": "2019-10-14T23:05:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/56e1aa4e074285d6de1e2738abe4880efa958057.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 8574193,
       "digest": null,
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2019-10-14T23:33:44Z",
       "updated_at": "2019-10-14T23:33:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/86f99b8a8cedd366d9767bdeab366879a9954291.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1130365,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-10-15T16:53:51Z",
       "updated_at": "2019-10-15T16:53:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/efaf279996450bce3097a1a6606844daa7c69759.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 8540887,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-10-16T18:09:04Z",
       "updated_at": "2019-10-16T18:09:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/acc12c9a7e5da73d355e72d00dd74dba9dbf35ad.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 8543862,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-10-16T21:36:51Z",
       "updated_at": "2019-10-16T21:36:52Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/91c51485ebe1c6aef1a1b19efb674311a5b10195.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 8544372,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2019-10-17T04:42:58Z",
       "updated_at": "2019-10-17T04:42:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/547714e0deef43f9f510131c97edb126890d71f3.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 8544561,
       "digest": null,
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2019-10-17T17:58:25Z",
       "updated_at": "2019-10-17T17:58:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d73a6cfe1d61ae1346a6facb3212ab287a2d7fb9.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 8545152,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-10-17T19:07:04Z",
       "updated_at": "2019-10-17T19:07:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/34438d81f7ea1b25d2dc1e02c754714bce13e73a.zip"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 8542794,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-10-17T19:25:35Z",
       "updated_at": "2019-10-17T19:25:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0cfa8ecfbf23aa46fb3e88794531144ab262ca21.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 8542794,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-10-18T03:55:51Z",
       "updated_at": "2019-10-18T03:55:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/456294fdfd61771f478338f81763e851b528e993.zip"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 8546222,
       "digest": null,
-      "download_count": 51,
+      "download_count": 54,
       "created_at": "2019-10-18T17:53:03Z",
       "updated_at": "2019-10-18T17:53:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/81d5f84f51596c24009089fb977e59fd05e0f28f.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 8546222,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-10-18T18:17:51Z",
       "updated_at": "2019-10-18T18:17:52Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1d9e33db15f12b571273479c00b344af972c7f25.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 8546232,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-10-18T19:35:09Z",
       "updated_at": "2019-10-18T19:35:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/12d4a0c6dbded4927b578c868759434ad4dd2d1c.zip"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 8546225,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-10-19T09:31:18Z",
       "updated_at": "2019-10-19T09:31:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ac9f76a98d3007b6717b8dd9e2aad641383fa5a5.zip"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 8546225,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-10-19T09:33:05Z",
       "updated_at": "2019-10-19T09:33:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cb1bf3c1ca1f80b5c0a2d92357a3c592f8313f89.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 8546226,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-10-19T10:20:29Z",
       "updated_at": "2019-10-19T10:20:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a9bd8358bd257152a713b385b713bc334d84006e.zip"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 8546226,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-10-19T10:30:44Z",
       "updated_at": "2019-10-19T10:30:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3d0d11dd31ecb6363cc7b324219698d957639452.zip"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 8546595,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-10-19T11:50:16Z",
       "updated_at": "2019-10-19T11:50:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8c8019ef78bf406767a1d3695ec431c26b0bff50.zip"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 8546595,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-10-19T12:16:26Z",
       "updated_at": "2019-10-19T12:16:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0ab90bea8f8a41afe5181b9bb60aa4b420e666bf.zip"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 8547143,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-10-19T12:45:38Z",
       "updated_at": "2019-10-19T12:45:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f43b4df8ecb04fc17429a39babf3a9f3997448ae.zip"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 8547410,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-10-19T13:13:18Z",
       "updated_at": "2019-10-19T13:13:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d0a7883bc2e6e353962c7be69f5d56d043ac09c8.zip"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 8546900,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-10-19T13:54:58Z",
       "updated_at": "2019-10-19T13:54:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0d0466efff7915f2ff929e0e85223841178eaac0.zip"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 8546900,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-10-19T14:00:20Z",
       "updated_at": "2019-10-19T14:00:20Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/84741292b0a04f1b3bb5922bccd7c3494b86f09d.zip"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 8546891,
       "digest": null,
-      "download_count": 48,
+      "download_count": 51,
       "created_at": "2019-10-21T21:14:40Z",
       "updated_at": "2019-10-21T21:14:42Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/af5d9297c708bb626e431e74b83e7748abf81e87.zip"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 8546891,
       "digest": null,
-      "download_count": 59,
+      "download_count": 62,
       "created_at": "2019-10-21T21:24:25Z",
       "updated_at": "2019-10-21T21:24:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/39b09ddbe2bd1dd5010bd0eaa6a0a570a907b8ff.zip"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 8549454,
       "digest": null,
-      "download_count": 62,
+      "download_count": 64,
       "created_at": "2019-10-22T00:26:24Z",
       "updated_at": "2019-10-22T00:26:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a1cad9612a4c4c48050bae0409dc321033698a2f.zip"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 8549207,
       "digest": null,
-      "download_count": 50,
+      "download_count": 53,
       "created_at": "2019-10-22T19:15:35Z",
       "updated_at": "2019-10-22T19:15:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/886d414b5d78ee9c1c795c979ce8193dfaac6b91.zip"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 8549711,
       "digest": null,
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2019-10-23T18:53:50Z",
       "updated_at": "2019-10-23T18:53:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/94dfef55140f6aa9b3dc3d071f9558a4afecb47d.zip"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 542608,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-10-24T03:05:31Z",
       "updated_at": "2019-10-24T03:05:32Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e8aa1098e5483fea8de59b220675248fbe41b9e1.zip"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 5887187,
       "digest": null,
-      "download_count": 62,
+      "download_count": 64,
       "created_at": "2019-10-24T22:41:02Z",
       "updated_at": "2019-10-24T22:41:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c1fd229b576da78685f923c55f1d08d876d4a12e.zip"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 8879592,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-10-25T18:17:49Z",
       "updated_at": "2019-10-25T18:17:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/de43df9bbd2178c6ae7d40156f485193a9b5218c.zip"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 8884705,
       "digest": null,
-      "download_count": 88,
+      "download_count": 90,
       "created_at": "2019-10-25T18:20:53Z",
       "updated_at": "2019-10-25T18:20:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6f1361ff017a4060c06fd5194eeecdb5cfb1e43d.zip"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 649342,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2019-10-26T07:24:31Z",
       "updated_at": "2019-10-26T07:24:32Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/47b7f29c99a986c29b1a24745678b285883aea6f.zip"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 1576291,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-10-26T07:28:10Z",
       "updated_at": "2019-10-26T07:28:11Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a7d5c38ab1814df9086fbbc00da4ee88a2931bac.zip"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 9044416,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-10-26T09:18:14Z",
       "updated_at": "2019-10-26T09:18:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6fdc164013359ecf012fb9dcd5c0ef9ed5aca192.zip"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 9044952,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-10-26T09:24:11Z",
       "updated_at": "2019-10-26T09:24:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3eb15e85b6d677bf6b1cbf6c9c3f17b505f28553.zip"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 9049887,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-10-28T22:17:39Z",
       "updated_at": "2019-10-28T22:17:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/38fb41a9ac7968540f417d5f939a7a29d978cfe2.zip"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 9052427,
       "digest": null,
-      "download_count": 50,
+      "download_count": 53,
       "created_at": "2019-10-28T22:45:55Z",
       "updated_at": "2019-10-28T22:45:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e7bf36b8fc1c88bea85ceab511029932b63da528.zip"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 9100992,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2019-10-29T12:59:58Z",
       "updated_at": "2019-10-29T12:59:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5bb9b3eec7b17ba61c54db9da38c741eda934ab5.zip"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 9100976,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-10-29T13:01:50Z",
       "updated_at": "2019-10-29T13:01:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3d346a6b0864f8a38f8cffefd83bfc185b4fdf40.zip"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 9104082,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-10-29T19:14:19Z",
       "updated_at": "2019-10-29T19:14:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/99bf879993925f3511880c063b7248a29dd3ac6a.zip"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 9103841,
       "digest": null,
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2019-11-01T23:51:38Z",
       "updated_at": "2019-11-01T23:51:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c86f21a0aa6c6d5d9e8e5bc6ecd606576ff52099.zip"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 9107747,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-02T09:05:09Z",
       "updated_at": "2019-11-02T09:05:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c3b2de3f1a41b3468d9fbece68371830080b09d6.zip"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 9107747,
       "digest": null,
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2019-11-02T09:08:15Z",
       "updated_at": "2019-11-02T09:08:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7c67bddcf500527c58be6876cecc0831827f49b1.zip"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 9107251,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-02T09:19:13Z",
       "updated_at": "2019-11-02T09:19:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f4973d08e36c53f522379048e02f0ea4efd9eea3.zip"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 9107502,
       "digest": null,
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2019-11-04T19:25:43Z",
       "updated_at": "2019-11-04T19:25:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e06405e79bc46ef6e3c0844f986db6b392e8188c.zip"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 8634830,
       "digest": null,
-      "download_count": 78,
+      "download_count": 79,
       "created_at": "2019-11-09T00:02:21Z",
       "updated_at": "2019-11-09T00:02:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1c6e51b8315ee168db26ea774b1214326f968477.zip"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 8635927,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-09T01:42:18Z",
       "updated_at": "2019-11-09T01:42:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d0777cf6e7662d9b1b6b80b3899e6ccc67dcd431.zip"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 8636976,
       "digest": null,
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2019-11-09T02:03:14Z",
       "updated_at": "2019-11-09T02:03:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4b2a33e0229eb6f53035b8c950346d6dcf00a742.zip"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 8637399,
       "digest": null,
-      "download_count": 65,
+      "download_count": 66,
       "created_at": "2019-11-09T02:40:39Z",
       "updated_at": "2019-11-09T02:40:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8d21224b78d59d5a7134f27ffad572674b2f6307.zip"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 8637812,
       "digest": null,
-      "download_count": 88,
+      "download_count": 90,
       "created_at": "2019-11-09T04:08:30Z",
       "updated_at": "2019-11-09T04:08:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a0dfbe24f67f154b8f4b76e8520a4a3617d913e3.zip"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 8638544,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2019-11-09T06:11:42Z",
       "updated_at": "2019-11-09T06:11:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8e65c58963ba6f67d810b2551c6409ebdfcebae1.zip"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 8638766,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-09T06:16:12Z",
       "updated_at": "2019-11-09T06:16:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d46d62bb9280db5088c98fb400a4ea1e3d7c1e27.zip"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 8639269,
       "digest": null,
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2019-11-09T06:36:48Z",
       "updated_at": "2019-11-09T06:36:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c4e4d57779511e31522bf95b1379e422db25da40.zip"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 8641120,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-11-09T11:50:51Z",
       "updated_at": "2019-11-09T11:50:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/46a34fff47caf5611ca1e9fca6c502b5cde1d3f5.zip"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 8641926,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-09T12:28:53Z",
       "updated_at": "2019-11-09T12:28:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b5d70e487da6d8b1a17159e7ae143492bdda7086.zip"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 8642138,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-09T12:35:44Z",
       "updated_at": "2019-11-09T12:35:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7da61c4f3ac9d77aecaa37d46c734fc311990bbc.zip"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 8642621,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-11-09T13:02:31Z",
       "updated_at": "2019-11-09T13:02:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/96cd5fb1316f6ca403743bcdad11a777ed813150.zip"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 8643011,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2019-11-09T13:22:18Z",
       "updated_at": "2019-11-09T13:22:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1c66b07df157e5e0a88528b4da84707ae9b7b43e.zip"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 8648203,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-09T14:01:04Z",
       "updated_at": "2019-11-09T14:01:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a3b1376352335cda3201b1d238ea7c7b7cacb582.zip"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 8648400,
       "digest": null,
-      "download_count": 61,
+      "download_count": 63,
       "created_at": "2019-11-09T15:20:29Z",
       "updated_at": "2019-11-09T15:20:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/01838944ad1dfeacdfa7bdadfaaea14608343aed.zip"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 8648400,
       "digest": null,
-      "download_count": 49,
+      "download_count": 51,
       "created_at": "2019-11-09T17:50:24Z",
       "updated_at": "2019-11-09T17:50:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a2a1581136c13e8a8bce836d7ff0a4c04fb38ef5.zip"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 8648967,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-09T18:09:46Z",
       "updated_at": "2019-11-09T18:09:47Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a2bda0e70a386c9f4ca42a7f35d43b1b70b2ba87.zip"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 8182253,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-11-09T18:36:25Z",
       "updated_at": "2019-11-09T18:36:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a4a056d234e5002561385ce8c98fa4d7d2379ac5.zip"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 8648967,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-09T18:59:34Z",
       "updated_at": "2019-11-09T18:59:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1ee0419dbbdad8928115757df7a0235ebcc70c98.zip"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 8648967,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-09T19:07:18Z",
       "updated_at": "2019-11-09T19:07:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fa60f28c215773062750264744a71ff7ea026208.zip"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 8648967,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-09T19:40:53Z",
       "updated_at": "2019-11-09T19:40:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3c4057d2aff4bc534d04a1fb9e69a2ca52603dd7.zip"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 8648962,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2019-11-09T20:34:31Z",
       "updated_at": "2019-11-09T20:34:32Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5a0c6bde22a882c0b854735c2e87bb1554c85b70.zip"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 1706339,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2019-11-09T20:46:21Z",
       "updated_at": "2019-11-09T20:46:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/33f81543d828ed1ee3eedbd7d4a12804a8ffe8a5.zip"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 6869302,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-09T21:17:58Z",
       "updated_at": "2019-11-09T21:17:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4845fe9a1c2e3c4b57b569fa0d9371f959083805.zip"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 8714099,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-11T18:07:28Z",
       "updated_at": "2019-11-11T18:07:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2fdf2ec680002d859448ead6a78fec9ecca7ec47.zip"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 8714887,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-11T18:50:11Z",
       "updated_at": "2019-11-11T18:50:11Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/64b7d2baf7cad92ca0312fd0202cf52d80208eaf.zip"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 8715042,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-11T19:02:02Z",
       "updated_at": "2019-11-11T19:02:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/deb2856b1b78977d3862e78a34fcffd3c159e390.zip"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 8715298,
       "digest": null,
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2019-11-11T19:28:31Z",
       "updated_at": "2019-11-11T19:28:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b0982492964c256ce246fa242fd115c21ad03fde.zip"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 8715574,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-11T19:45:02Z",
       "updated_at": "2019-11-11T19:45:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c03377369921c617b203ba8af61d5c5616d6b779.zip"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 8716267,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-11T20:26:45Z",
       "updated_at": "2019-11-11T20:26:46Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3279708e303de4ac30dfa092dfdd014090620686.zip"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 8716518,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-11T20:37:40Z",
       "updated_at": "2019-11-11T20:37:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6d20d17b0c09ba073a1bb0aeac8c2ba1567789f2.zip"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 8716725,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-11T20:51:29Z",
       "updated_at": "2019-11-11T20:51:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0a96c546597183331de2337c42318b9e58871614.zip"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 8716958,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-11T21:12:35Z",
       "updated_at": "2019-11-11T21:12:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6f3dc7a5d3dd08a1291a8963ae00dad3149fff10.zip"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 8717522,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-11T22:11:30Z",
       "updated_at": "2019-11-11T22:11:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/66b7b55f6984ced744a83db70874f8f71a7c4f16.zip"
@@ -4891,7 +4891,7 @@
       "state": "uploaded",
       "size": 8717800,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-11T22:24:57Z",
       "updated_at": "2019-11-11T22:24:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d6b83b704c01290c4ce5b376bf315516cac4c645.zip"
@@ -4927,7 +4927,7 @@
       "state": "uploaded",
       "size": 8717977,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-11T22:43:15Z",
       "updated_at": "2019-11-11T22:43:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8317ae340cf509137ee561965678f207cdd2bf20.zip"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 8714699,
       "digest": null,
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2019-11-11T23:20:37Z",
       "updated_at": "2019-11-11T23:20:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ac24efaf8f88fd283cad1c1e296fe9bc5c785061.zip"
@@ -5035,7 +5035,7 @@
       "state": "uploaded",
       "size": 8721438,
       "digest": null,
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2019-11-12T23:27:33Z",
       "updated_at": "2019-11-12T23:27:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/195204450c25dbcdd85cbfb7b630521a648cdfa5.zip"
@@ -5107,7 +5107,7 @@
       "state": "uploaded",
       "size": 8721438,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-12T23:51:40Z",
       "updated_at": "2019-11-12T23:51:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8b1803a77debd7010807ba17c21a2419ef455b69.zip"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 8722839,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2019-11-13T00:33:53Z",
       "updated_at": "2019-11-13T00:33:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4189418bd30936d3ac6f3025e78d86a6a09d7268.zip"
@@ -5179,7 +5179,7 @@
       "state": "uploaded",
       "size": 8722952,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2019-11-13T01:30:58Z",
       "updated_at": "2019-11-13T01:30:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5da94271021b79e8dd4456dfec5546564250bc95.zip"
@@ -5215,7 +5215,7 @@
       "state": "uploaded",
       "size": 8956360,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2019-11-13T01:49:22Z",
       "updated_at": "2019-11-13T01:49:23Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2dfc8d6afde8ae66caa54953bb2fb154c7414224.zip"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 8949051,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-13T03:01:08Z",
       "updated_at": "2019-11-13T03:01:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/03379616e5c3745d195963e490ed9e3f0e1d33ee.zip"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 8949303,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-13T03:05:40Z",
       "updated_at": "2019-11-13T03:05:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/09d64b94f42084a2472fbcb36c77244b0041f48f.zip"
@@ -5359,7 +5359,7 @@
       "state": "uploaded",
       "size": 8949303,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-13T03:37:55Z",
       "updated_at": "2019-11-13T03:37:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2224d469b2a55322e21a32daed95e102a1872fce.zip"
@@ -5431,7 +5431,7 @@
       "state": "uploaded",
       "size": 8949547,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-13T03:48:15Z",
       "updated_at": "2019-11-13T03:48:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c7bdaec78ee807bc8cda4eaead519ec896ee241c.zip"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 8956556,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-13T06:32:34Z",
       "updated_at": "2019-11-13T06:32:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1a84e51b480e3ffa81695105f20febb6c178647d.zip"
@@ -5611,7 +5611,7 @@
       "state": "uploaded",
       "size": 896854,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-15T00:41:28Z",
       "updated_at": "2019-11-15T00:41:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c901412e5092a77b453400a56612a0460acc1893.zip"
@@ -5647,7 +5647,7 @@
       "state": "uploaded",
       "size": 8975297,
       "digest": null,
-      "download_count": 63,
+      "download_count": 64,
       "created_at": "2019-11-15T19:31:59Z",
       "updated_at": "2019-11-15T19:31:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a112f4b99b3b41abf8951c4557ec37d42cb4f866.zip"
@@ -5719,7 +5719,7 @@
       "state": "uploaded",
       "size": 8975548,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-11-16T09:02:17Z",
       "updated_at": "2019-11-16T09:02:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/17ec02c45c57c4ba7459fec2ec4229a8831a5e78.zip"
@@ -5755,7 +5755,7 @@
       "state": "uploaded",
       "size": 6375243,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-11-16T09:06:16Z",
       "updated_at": "2019-11-16T09:06:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/85ae5eb6a37b2e6d9dfbd30f61a893e4604d1e9d.zip"
@@ -5791,7 +5791,7 @@
       "state": "uploaded",
       "size": 8975326,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-11-16T09:12:57Z",
       "updated_at": "2019-11-16T09:12:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/65047cf0af49ae19dac23a7cbfbc4f9f17306c1e.zip"
@@ -5899,7 +5899,7 @@
       "state": "uploaded",
       "size": 6785218,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-11-16T09:36:11Z",
       "updated_at": "2019-11-16T09:36:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4cfa0be336d54a72f11afe26f602f0cbd5131245.zip"
@@ -5935,7 +5935,7 @@
       "state": "uploaded",
       "size": 6488323,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-16T09:39:05Z",
       "updated_at": "2019-11-16T09:39:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d48ae8f1afc2861eaf297359f8e1fe816e5f5044.zip"
@@ -5971,7 +5971,7 @@
       "state": "uploaded",
       "size": 6856378,
       "digest": null,
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2019-11-16T09:47:00Z",
       "updated_at": "2019-11-16T09:47:01Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d64ecd6130a854ac7963ec4327346d8b000f0553.zip"
@@ -6007,7 +6007,7 @@
       "state": "uploaded",
       "size": 7326652,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-16T10:07:54Z",
       "updated_at": "2019-11-16T10:07:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e6e47c71ca029bb01ffba6b8560365b995d6616d.zip"
@@ -6079,7 +6079,7 @@
       "state": "uploaded",
       "size": 9458918,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-16T11:27:26Z",
       "updated_at": "2019-11-16T11:27:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9142edc7d362bfa44c3f5acab05ef44e52184143.zip"
@@ -6115,7 +6115,7 @@
       "state": "uploaded",
       "size": 8482848,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-16T12:48:18Z",
       "updated_at": "2019-11-16T12:48:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5ef883ef1d9f6eb8fc1e229c211182d441cb4a98.zip"
@@ -6223,7 +6223,7 @@
       "state": "uploaded",
       "size": 8482419,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-18T18:37:03Z",
       "updated_at": "2019-11-18T18:37:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a10d72f521c08661e00dc7bb87e50e8832e0dbba.zip"
@@ -6259,7 +6259,7 @@
       "state": "uploaded",
       "size": 8492295,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-18T18:57:31Z",
       "updated_at": "2019-11-18T18:57:32Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fb663cc76d2ee7648ff4eefc2de4c10d89e7dfd1.zip"
@@ -6295,7 +6295,7 @@
       "state": "uploaded",
       "size": 8492087,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-18T19:08:32Z",
       "updated_at": "2019-11-18T19:08:33Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/abfde62c66947b9152da8b261d02cf8e8763c833.zip"
@@ -6331,7 +6331,7 @@
       "state": "uploaded",
       "size": 8492087,
       "digest": null,
-      "download_count": 75,
+      "download_count": 77,
       "created_at": "2019-11-18T20:07:24Z",
       "updated_at": "2019-11-18T20:07:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/dab1c16ac97bf3c2ac090bd616d40d1e672e550d.zip"
@@ -6367,7 +6367,7 @@
       "state": "uploaded",
       "size": 8492056,
       "digest": null,
-      "download_count": 76,
+      "download_count": 78,
       "created_at": "2019-11-19T15:17:14Z",
       "updated_at": "2019-11-19T15:17:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b628eb4a0336615cbe8f8cb053692daf30704f97.zip"
@@ -6403,7 +6403,7 @@
       "state": "uploaded",
       "size": 5522505,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2019-11-21T03:58:13Z",
       "updated_at": "2019-11-21T03:58:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/927967b1aed5cd7b5b77985ee22fd956df19b0aa.zip"
@@ -6439,7 +6439,7 @@
       "state": "uploaded",
       "size": 5522505,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-21T03:59:02Z",
       "updated_at": "2019-11-21T03:59:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/362845f2c146571c52fe967a714c6358bed476fa.zip"
@@ -6475,7 +6475,7 @@
       "state": "uploaded",
       "size": 8492088,
       "digest": null,
-      "download_count": 58,
+      "download_count": 60,
       "created_at": "2019-11-21T04:45:48Z",
       "updated_at": "2019-11-21T04:45:48Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/905ef614196f286dacd79f97720c97897195b8ae.zip"
@@ -6547,7 +6547,7 @@
       "state": "uploaded",
       "size": 8492521,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-21T18:07:33Z",
       "updated_at": "2019-11-21T18:07:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/56542567a943e5a14cec070e1fe765f77433bcf2.zip"
@@ -6583,7 +6583,7 @@
       "state": "uploaded",
       "size": 8494199,
       "digest": null,
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2019-11-21T22:33:08Z",
       "updated_at": "2019-11-21T22:33:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b43b60f4b2d95bea9505b3e5781b2b95382df526.zip"
@@ -6619,7 +6619,7 @@
       "state": "uploaded",
       "size": 9007755,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-22T02:33:43Z",
       "updated_at": "2019-11-22T02:33:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/39d824913aab033afdb3e2f7c23331ef228634f6.zip"
@@ -6655,7 +6655,7 @@
       "state": "uploaded",
       "size": 9007758,
       "digest": null,
-      "download_count": 64,
+      "download_count": 65,
       "created_at": "2019-11-22T07:27:48Z",
       "updated_at": "2019-11-22T07:27:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/afa82f7eedf15354f74260981710511be8a6faf0.zip"
@@ -6691,7 +6691,7 @@
       "state": "uploaded",
       "size": 9007104,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-22T18:32:03Z",
       "updated_at": "2019-11-22T18:32:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7e77a1349e5e2e7f90da75ad1380af32e6838acc.zip"
@@ -6727,7 +6727,7 @@
       "state": "uploaded",
       "size": 9007150,
       "digest": null,
-      "download_count": 56,
+      "download_count": 59,
       "created_at": "2019-11-22T18:33:43Z",
       "updated_at": "2019-11-22T18:33:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b9d323fafe4b2f1ff03129839d37dbf922b61571.zip"
@@ -6763,7 +6763,7 @@
       "state": "uploaded",
       "size": 8999848,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-22T19:15:56Z",
       "updated_at": "2019-11-22T19:15:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d59be963309bf0df971f374a010d21312c2efd3e.zip"
@@ -6799,7 +6799,7 @@
       "state": "uploaded",
       "size": 8999813,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-22T19:18:34Z",
       "updated_at": "2019-11-22T19:18:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7c72e1a7c3fd831755c36bae2732cfa15de06ea2.zip"
@@ -6835,7 +6835,7 @@
       "state": "uploaded",
       "size": 8999793,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-22T19:35:18Z",
       "updated_at": "2019-11-22T19:35:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d22e46d3162ec8563d670ee9b38c2577f9da7b97.zip"
@@ -6871,7 +6871,7 @@
       "state": "uploaded",
       "size": 8992682,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-22T20:08:15Z",
       "updated_at": "2019-11-22T20:08:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8ed008ffe926edba18390bc12e909ac77799b2c8.zip"
@@ -6907,7 +6907,7 @@
       "state": "uploaded",
       "size": 8993741,
       "digest": null,
-      "download_count": 61,
+      "download_count": 63,
       "created_at": "2019-11-22T21:08:02Z",
       "updated_at": "2019-11-22T21:08:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/00913d97101119dc410526d5d85af67fc581557e.zip"
@@ -6943,7 +6943,7 @@
       "state": "uploaded",
       "size": 1308746,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-11-22T21:36:15Z",
       "updated_at": "2019-11-22T21:36:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f9e9cd2958541ff2340bf8c9f5bcf59358c5ea59.zip"
@@ -6979,7 +6979,7 @@
       "state": "uploaded",
       "size": 8994078,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-22T22:18:04Z",
       "updated_at": "2019-11-22T22:18:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/24f54fd8547d47fe38195109b4b42d1b0aafe22b.zip"
@@ -7015,7 +7015,7 @@
       "state": "uploaded",
       "size": 5941744,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-11-23T08:49:22Z",
       "updated_at": "2019-11-23T08:49:23Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2e023b2d7996b3fc28106e6f7f28651577180e4b.zip"
@@ -7051,7 +7051,7 @@
       "state": "uploaded",
       "size": 8994078,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-11-23T09:07:58Z",
       "updated_at": "2019-11-23T09:07:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c5ada618fb96fe5cc6e18219a8492340aa500916.zip"
@@ -7123,7 +7123,7 @@
       "state": "uploaded",
       "size": 9002384,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-23T10:04:25Z",
       "updated_at": "2019-11-23T10:04:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/118974bc0522e77569a4720ed54b2480086f7801.zip"
@@ -7159,7 +7159,7 @@
       "state": "uploaded",
       "size": 9002130,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-23T10:08:24Z",
       "updated_at": "2019-11-23T10:08:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/65fd31c70e3776ec0d1596cc7a1045616c6ae733.zip"
@@ -7195,7 +7195,7 @@
       "state": "uploaded",
       "size": 9002221,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-23T10:14:27Z",
       "updated_at": "2019-11-23T10:14:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ff322d374c352f415dca23ac63790c9349fe30da.zip"
@@ -7231,7 +7231,7 @@
       "state": "uploaded",
       "size": 9002128,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-11-23T10:14:35Z",
       "updated_at": "2019-11-23T10:14:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/422fd3f4f6a63027eb8d16d0e8527a67ee722230.zip"
@@ -7267,7 +7267,7 @@
       "state": "uploaded",
       "size": 9009232,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-11-23T11:02:57Z",
       "updated_at": "2019-11-23T11:02:57Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7e8f0a19146f14f87cddd9897d8a9d4fbbe7a3de.zip"
@@ -7303,7 +7303,7 @@
       "state": "uploaded",
       "size": 9009232,
       "digest": null,
-      "download_count": 56,
+      "download_count": 59,
       "created_at": "2019-11-23T11:08:13Z",
       "updated_at": "2019-11-23T11:08:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/abf2ded5b11ddac5d7e7789f8c54d7f0b3dc217b.zip"
@@ -7339,7 +7339,7 @@
       "state": "uploaded",
       "size": 9009439,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-11-23T11:19:37Z",
       "updated_at": "2019-11-23T11:19:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/afa4b28daaac0ec3bfcbcd0c4fcbf7d2609c081c.zip"
@@ -7411,7 +7411,7 @@
       "state": "uploaded",
       "size": 9009403,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-11-30T09:14:05Z",
       "updated_at": "2019-11-30T09:14:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/10e402457f17af3a3cdae4ba77dbaa89f124fca5.zip"
@@ -7447,7 +7447,7 @@
       "state": "uploaded",
       "size": 9009148,
       "digest": null,
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2019-12-02T21:22:34Z",
       "updated_at": "2019-12-02T21:22:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0b46a4ff0c58730336c8a136e798b33dbbbe51b1.zip"
@@ -7591,7 +7591,7 @@
       "state": "uploaded",
       "size": 8685587,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-12-03T19:06:17Z",
       "updated_at": "2019-12-03T19:06:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5e922dda5aacb4217130a0bcf64fc9bef93947c6.zip"
@@ -7627,7 +7627,7 @@
       "state": "uploaded",
       "size": 8685589,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2019-12-03T19:40:02Z",
       "updated_at": "2019-12-03T19:40:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/48ef62e10a4eb54a46f7d07e9cc1d1852b4653bd.zip"
@@ -7663,7 +7663,7 @@
       "state": "uploaded",
       "size": 9009461,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-12-03T23:13:08Z",
       "updated_at": "2019-12-03T23:13:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/50ffbf330d21910da9cb6c32354976f79afefa6d.zip"
@@ -7699,7 +7699,7 @@
       "state": "uploaded",
       "size": 9009667,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2019-12-04T01:03:06Z",
       "updated_at": "2019-12-04T01:03:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/68f78788aa7554ee0070b53e93e6a19a4495b06e.zip"
@@ -7735,7 +7735,7 @@
       "state": "uploaded",
       "size": 9011421,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2019-12-04T01:43:18Z",
       "updated_at": "2019-12-04T01:43:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1b55e3e130f5e5a457460a3d8b37efa3c2e47d5c.zip"
@@ -7771,7 +7771,7 @@
       "state": "uploaded",
       "size": 9011421,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-12-04T02:10:30Z",
       "updated_at": "2019-12-04T02:10:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1c7ceee5789760754095f9e322010ea9c4b29838.zip"
@@ -7807,7 +7807,7 @@
       "state": "uploaded",
       "size": 9011423,
       "digest": null,
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2019-12-04T02:24:49Z",
       "updated_at": "2019-12-04T02:24:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2473518d01a22f021fb0db16692f9f67c8941eb5.zip"
@@ -7843,7 +7843,7 @@
       "state": "uploaded",
       "size": 9011423,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2019-12-04T03:43:47Z",
       "updated_at": "2019-12-04T03:43:48Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/813174eb48e7a4b92939cba246142d6897df1a61.zip"
@@ -7915,7 +7915,7 @@
       "state": "uploaded",
       "size": 9011520,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2019-12-04T23:38:20Z",
       "updated_at": "2019-12-04T23:38:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/51c16daf6c48a45c7e44559a2abdbaeb6e54797c.zip"
@@ -7951,7 +7951,7 @@
       "state": "uploaded",
       "size": 9012033,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2019-12-05T00:36:27Z",
       "updated_at": "2019-12-05T00:36:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/efccecedfc6657f53fd22b60bf99661fcd758337.zip"
@@ -7987,7 +7987,7 @@
       "state": "uploaded",
       "size": 9012038,
       "digest": null,
-      "download_count": 65,
+      "download_count": 66,
       "created_at": "2019-12-05T01:33:35Z",
       "updated_at": "2019-12-05T01:33:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3d4244d3a3bf022830632343dcf9cdfebe60c659.zip"
@@ -8059,7 +8059,7 @@
       "state": "uploaded",
       "size": 9013248,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2019-12-06T18:09:16Z",
       "updated_at": "2019-12-06T18:09:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/583dad1d54beefe2f7336f10726c1fc18fce45f6.zip"
@@ -8095,7 +8095,7 @@
       "state": "uploaded",
       "size": 9031819,
       "digest": null,
-      "download_count": 63,
+      "download_count": 65,
       "created_at": "2019-12-06T18:10:08Z",
       "updated_at": "2019-12-06T18:10:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a41befd3cb2577d2489d8d9ab1301f4b61b65bf1.zip"
@@ -8131,7 +8131,7 @@
       "state": "uploaded",
       "size": 9031733,
       "digest": null,
-      "download_count": 61,
+      "download_count": 63,
       "created_at": "2019-12-07T00:18:17Z",
       "updated_at": "2019-12-07T00:18:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a620f1cafb55af6ca7672e66989ae1c21f03dbac.zip"
@@ -8167,7 +8167,7 @@
       "state": "uploaded",
       "size": 9031761,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-12-07T09:59:16Z",
       "updated_at": "2019-12-07T09:59:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cb2fde008dd25ec1c5b770c823cc56ca76dc4271.zip"
@@ -8203,7 +8203,7 @@
       "state": "uploaded",
       "size": 9031870,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-12-07T10:01:09Z",
       "updated_at": "2019-12-07T10:01:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8c8bc466409bccf5dfd04067403384d82bda17ae.zip"
@@ -8239,7 +8239,7 @@
       "state": "uploaded",
       "size": 9031870,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-12-07T11:01:25Z",
       "updated_at": "2019-12-07T11:01:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/53b5820e209c4d7cc9de55f3e8fd388ef3ad45ef.zip"
@@ -8275,7 +8275,7 @@
       "state": "uploaded",
       "size": 9032017,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-12-07T11:48:15Z",
       "updated_at": "2019-12-07T11:48:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/06a113bae0d033544a7309cc95a8deaacd1b29f3.zip"
@@ -8311,7 +8311,7 @@
       "state": "uploaded",
       "size": 9024184,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-12-07T11:55:39Z",
       "updated_at": "2019-12-07T11:55:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/61e6ce4b17bbb47bf9ad7300fda0b7381cf32743.zip"
@@ -8347,7 +8347,7 @@
       "state": "uploaded",
       "size": 9029848,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-12-07T12:16:37Z",
       "updated_at": "2019-12-07T12:16:38Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/99345b89d61d71129e7dea520959677e6b277a98.zip"
@@ -8383,7 +8383,7 @@
       "state": "uploaded",
       "size": 9029949,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-12-07T12:47:52Z",
       "updated_at": "2019-12-07T12:47:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5764738af0124d38b0f882845768788482b8e445.zip"
@@ -8419,7 +8419,7 @@
       "state": "uploaded",
       "size": 9029949,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2019-12-07T13:16:33Z",
       "updated_at": "2019-12-07T13:16:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fc5cf7456b350ab76a6964a80f1953359c467b36.zip"
@@ -8455,7 +8455,7 @@
       "state": "uploaded",
       "size": 9029764,
       "digest": null,
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2019-12-07T13:56:03Z",
       "updated_at": "2019-12-07T13:56:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7435145342ff90a0e55f8d7cf295026442cebc91.zip"
@@ -8491,7 +8491,7 @@
       "state": "uploaded",
       "size": 6996640,
       "digest": null,
-      "download_count": 59,
+      "download_count": 61,
       "created_at": "2019-12-14T00:08:22Z",
       "updated_at": "2019-12-14T00:08:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/372313505ee5d69fd9a29c9e0384b83b245d8915.zip"
@@ -8527,7 +8527,7 @@
       "state": "uploaded",
       "size": 6996651,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2019-12-14T00:50:44Z",
       "updated_at": "2019-12-14T00:50:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e38524a27a53ef7707a15aa434100c6736e9b719.zip"
@@ -8563,7 +8563,7 @@
       "state": "uploaded",
       "size": 9034782,
       "digest": null,
-      "download_count": 54,
+      "download_count": 57,
       "created_at": "2019-12-14T10:05:44Z",
       "updated_at": "2019-12-14T10:05:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/bd8b29b60ce4c84eaf4b4655d18f4039ab43fba5.zip"
@@ -8599,7 +8599,7 @@
       "state": "uploaded",
       "size": 8375318,
       "digest": null,
-      "download_count": 56,
+      "download_count": 58,
       "created_at": "2019-12-14T10:43:43Z",
       "updated_at": "2019-12-14T10:43:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c74c8a6f8251f458cc4908c4db1df36a8fbb9ac5.zip"
@@ -8635,7 +8635,7 @@
       "state": "uploaded",
       "size": 8026509,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2019-12-14T10:46:10Z",
       "updated_at": "2019-12-14T10:46:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0a065bba0f0f6654e8e47d8560db25e2936f6e5d.zip"
@@ -8671,7 +8671,7 @@
       "state": "uploaded",
       "size": 9034853,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2019-12-14T11:31:56Z",
       "updated_at": "2019-12-14T11:31:57Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c1e99b2eeec78cf68605ddc1613853fc1cd98fe5.zip"
@@ -8707,7 +8707,7 @@
       "state": "uploaded",
       "size": 8031677,
       "digest": null,
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2019-12-14T11:42:56Z",
       "updated_at": "2019-12-14T11:42:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/788969c2f126efbd838363a92999aa250a083e7c.zip"
@@ -8815,7 +8815,7 @@
       "state": "uploaded",
       "size": 7001968,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-12-14T13:53:47Z",
       "updated_at": "2019-12-14T13:53:48Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e75440c8c05dc5805fcda4212532267f3e8a4ee5.zip"
@@ -8851,7 +8851,7 @@
       "state": "uploaded",
       "size": 8380760,
       "digest": null,
-      "download_count": 58,
+      "download_count": 60,
       "created_at": "2019-12-14T14:05:02Z",
       "updated_at": "2019-12-14T14:05:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/351d1390b528448f50b57b3815fcb8d6b68a737b.zip"
@@ -8887,7 +8887,7 @@
       "state": "uploaded",
       "size": 9035380,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-12-21T11:03:05Z",
       "updated_at": "2019-12-21T11:03:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6c0ad5d4978812524f1968c87d3495bcb3d4a34a.zip"
@@ -8923,7 +8923,7 @@
       "state": "uploaded",
       "size": 8031777,
       "digest": null,
-      "download_count": 56,
+      "download_count": 59,
       "created_at": "2019-12-21T11:18:12Z",
       "updated_at": "2019-12-21T11:18:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/07b120731f1489fb15801f837a0287e3bc0d8abb.zip"
@@ -8959,7 +8959,7 @@
       "state": "uploaded",
       "size": 8031745,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-12-21T11:47:12Z",
       "updated_at": "2019-12-21T11:47:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/07484c4b3c5538a87031838239e9e2a5ae892656.zip"
@@ -8995,7 +8995,7 @@
       "state": "uploaded",
       "size": 9035173,
       "digest": null,
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2019-12-21T11:56:39Z",
       "updated_at": "2019-12-21T11:56:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4b402165a94c50d011534e848cb43ae1e51ae330.zip"
@@ -9031,7 +9031,7 @@
       "state": "uploaded",
       "size": 7006591,
       "digest": null,
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2019-12-21T12:05:10Z",
       "updated_at": "2019-12-21T12:05:11Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/bc13ab4e50cf5b98c8a23ec38ff4b6846ce46f7f.zip"
@@ -9139,7 +9139,7 @@
       "state": "uploaded",
       "size": 8371104,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-12-21T15:25:30Z",
       "updated_at": "2019-12-21T15:25:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c5e39b7efed382e80a629d4c831d6c4140016149.zip"
@@ -9211,7 +9211,7 @@
       "state": "uploaded",
       "size": 8022064,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-12-21T16:19:27Z",
       "updated_at": "2019-12-21T16:19:27Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/37a158f96b8f2e066c56d40fb09b242df4d66115.zip"
@@ -9283,7 +9283,7 @@
       "state": "uploaded",
       "size": 8022064,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-12-21T16:45:18Z",
       "updated_at": "2019-12-21T16:45:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/27d8d3f2f96f177a28a0d94219b88266229a5cab.zip"
@@ -9319,7 +9319,7 @@
       "state": "uploaded",
       "size": 6991512,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-12-21T17:47:35Z",
       "updated_at": "2019-12-21T17:47:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/25a8828d2dee58462416ca4f7cd0b64f061c574a.zip"
@@ -9355,7 +9355,7 @@
       "state": "uploaded",
       "size": 6991512,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2019-12-21T17:53:08Z",
       "updated_at": "2019-12-21T17:53:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c52c8441023b097effed1b1f7b61e0711f0a479e.zip"
@@ -9391,7 +9391,7 @@
       "state": "uploaded",
       "size": 6991511,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-12-21T18:15:30Z",
       "updated_at": "2019-12-21T18:15:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/13d40bc7bb5db21c94372349c766fdfd92fe44cd.zip"
@@ -9463,7 +9463,7 @@
       "state": "uploaded",
       "size": 8022152,
       "digest": null,
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2019-12-21T19:23:21Z",
       "updated_at": "2019-12-21T19:23:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/067ee455999e832fb850eb62ff330c9d1c48af7d.zip"
@@ -9499,7 +9499,7 @@
       "state": "uploaded",
       "size": 9026038,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2019-12-21T19:38:08Z",
       "updated_at": "2019-12-21T19:38:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2d258550426d9db7fb1446ef6f2931630feae292.zip"
@@ -9535,7 +9535,7 @@
       "state": "uploaded",
       "size": 8022366,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2019-12-28T10:36:17Z",
       "updated_at": "2019-12-28T10:36:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0b272add41e386e49af7aac1105fbe206848bd53.zip"
@@ -9571,7 +9571,7 @@
       "state": "uploaded",
       "size": 6991693,
       "digest": null,
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2019-12-28T10:39:07Z",
       "updated_at": "2019-12-28T10:39:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0cf898011cf05c1b97b2f54c7204287d5c66457e.zip"
@@ -9607,7 +9607,7 @@
       "state": "uploaded",
       "size": 8022366,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2019-12-28T10:39:21Z",
       "updated_at": "2019-12-28T10:39:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3411ec1eb18c096e31f68fa97f9860b7b6d2a2e2.zip"
@@ -9643,7 +9643,7 @@
       "state": "uploaded",
       "size": 9026492,
       "digest": null,
-      "download_count": 56,
+      "download_count": 59,
       "created_at": "2019-12-28T11:13:19Z",
       "updated_at": "2019-12-28T11:13:20Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/49c3167f37cfc5e12380ed88435f63179d9775bb.zip"
@@ -9679,7 +9679,7 @@
       "state": "uploaded",
       "size": 8371439,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2019-12-28T11:30:48Z",
       "updated_at": "2019-12-28T11:30:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0b8911e9e86cc2e7bc2689b1b5f262cb3d0f5f9a.zip"
@@ -9787,7 +9787,7 @@
       "state": "uploaded",
       "size": 6991908,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2020-01-11T10:42:20Z",
       "updated_at": "2020-01-11T10:42:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a83d989a410ecb2a79ef498324808a9a3cdc1d2a.zip"
@@ -9823,7 +9823,7 @@
       "state": "uploaded",
       "size": 9026505,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2020-01-14T23:52:52Z",
       "updated_at": "2020-01-14T23:52:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4094f4132d0221cd1b14b6bd46f92f2c420f46e4.zip"
@@ -9859,7 +9859,7 @@
       "state": "uploaded",
       "size": 9026537,
       "digest": null,
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2020-01-16T18:06:44Z",
       "updated_at": "2020-01-16T18:06:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c5eb40f819f79b6f92b18dcd015bfda5807bb034.zip"
@@ -9895,7 +9895,7 @@
       "state": "uploaded",
       "size": 9026534,
       "digest": null,
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2020-01-16T18:22:24Z",
       "updated_at": "2020-01-16T18:22:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1319fefb8debb92832d2edc833423148c1651911.zip"
@@ -9931,7 +9931,7 @@
       "state": "uploaded",
       "size": 9026899,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2020-01-17T19:31:06Z",
       "updated_at": "2020-01-17T19:31:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/867ef659f8e6ef266fa6b6d08f8e43327c1273ac.zip"
@@ -10003,7 +10003,7 @@
       "state": "uploaded",
       "size": 8974447,
       "digest": null,
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2020-01-17T21:10:01Z",
       "updated_at": "2020-01-17T21:10:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f155cf08536b088f85b4ac7e90b178ee7bb7bbc6.zip"
@@ -10039,7 +10039,7 @@
       "state": "uploaded",
       "size": 8979923,
       "digest": null,
-      "download_count": 59,
+      "download_count": 61,
       "created_at": "2020-01-17T21:57:30Z",
       "updated_at": "2020-01-17T21:57:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/da565b9fc8b9336b5f75ca368163b341f8a6add7.zip"
@@ -10111,7 +10111,7 @@
       "state": "uploaded",
       "size": 8979941,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-01-18T01:23:06Z",
       "updated_at": "2020-01-18T01:23:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e76d38865e1123d2b572e35fabf7e64f4af78963.zip"
@@ -10147,7 +10147,7 @@
       "state": "uploaded",
       "size": 8979941,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2020-01-18T10:03:40Z",
       "updated_at": "2020-01-18T10:03:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2f6496bd2c8040a4ecd2e6bb10e56b2359a17f53.zip"
@@ -10183,7 +10183,7 @@
       "state": "uploaded",
       "size": 8980190,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-01-21T18:03:17Z",
       "updated_at": "2020-01-21T18:03:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/256c176f90b130b9a8357d1b047017fc68d55707.zip"
@@ -10219,7 +10219,7 @@
       "state": "uploaded",
       "size": 7974274,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-01-25T10:42:43Z",
       "updated_at": "2020-01-25T10:42:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f91eb49ad7a9abf27d3cc490ec8ef7a18d90478a.zip"
@@ -10291,7 +10291,7 @@
       "state": "uploaded",
       "size": 9009519,
       "digest": null,
-      "download_count": 49,
+      "download_count": 51,
       "created_at": "2020-01-29T00:07:13Z",
       "updated_at": "2020-01-29T00:07:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e16b21826334ee3dbbd87b883eddbbefe6cede0d.zip"
@@ -10327,7 +10327,7 @@
       "state": "uploaded",
       "size": 9009519,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-01-29T00:11:36Z",
       "updated_at": "2020-01-29T00:11:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8efa125ecadc407842defe56b69d03218e1f287a.zip"
@@ -10363,7 +10363,7 @@
       "state": "uploaded",
       "size": 9009519,
       "digest": null,
-      "download_count": 51,
+      "download_count": 54,
       "created_at": "2020-01-29T00:20:28Z",
       "updated_at": "2020-01-29T00:20:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fe7c43e11c9d585f94911ba5cbfe87e8cd43090c.zip"
@@ -10399,7 +10399,7 @@
       "state": "uploaded",
       "size": 9009433,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-01-29T01:42:40Z",
       "updated_at": "2020-01-29T01:42:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/64160c2a38341aebe2262dcd4cd4c30f022b431c.zip"
@@ -10435,7 +10435,7 @@
       "state": "uploaded",
       "size": 9012148,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-01-29T01:49:43Z",
       "updated_at": "2020-01-29T01:49:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2a9768051f3b7a930f3abc0634f4d87bd90a286d.zip"
@@ -10471,7 +10471,7 @@
       "state": "uploaded",
       "size": 9012148,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-01-31T17:54:15Z",
       "updated_at": "2020-01-31T17:54:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b7a03e86f8d5b39d04979d7368d27d4385980a43.zip"
@@ -10507,7 +10507,7 @@
       "state": "uploaded",
       "size": 9012148,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-01T10:01:20Z",
       "updated_at": "2020-02-01T10:01:20Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/bf7c7843e9b5f7ae7fc64dc84bc4843c19ad77ba.zip"
@@ -10543,7 +10543,7 @@
       "state": "uploaded",
       "size": 9012148,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-01T10:08:04Z",
       "updated_at": "2020-02-01T10:08:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6bef0e5e2fbad9c5b9a192cf1905dacc709babfe.zip"
@@ -10615,7 +10615,7 @@
       "state": "uploaded",
       "size": 9011378,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-02-01T10:53:02Z",
       "updated_at": "2020-02-01T10:53:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2c635d22f8cae246311ed5aa8fed099a18a63ad0.zip"
@@ -10651,7 +10651,7 @@
       "state": "uploaded",
       "size": 9011790,
       "digest": null,
-      "download_count": 49,
+      "download_count": 51,
       "created_at": "2020-02-01T11:28:33Z",
       "updated_at": "2020-02-01T11:28:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e94c42ec093e5d1e94987ec24c35aa76724f5d33.zip"
@@ -10687,7 +10687,7 @@
       "state": "uploaded",
       "size": 9011695,
       "digest": null,
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2020-02-01T12:02:06Z",
       "updated_at": "2020-02-01T12:02:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b8cc2e919c01adba8c47867596905f603ee29450.zip"
@@ -10723,7 +10723,7 @@
       "state": "uploaded",
       "size": 9011695,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-02-01T12:46:39Z",
       "updated_at": "2020-02-01T12:46:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e83d91d264a19a8a2ea8a5087c227ffb73ebbbe4.zip"
@@ -10795,7 +10795,7 @@
       "state": "uploaded",
       "size": 9011710,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-01T13:30:06Z",
       "updated_at": "2020-02-01T13:30:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cb5662dae3e498309344ac18bac4076b24c368c3.zip"
@@ -10831,7 +10831,7 @@
       "state": "uploaded",
       "size": 9011710,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-02-01T13:43:28Z",
       "updated_at": "2020-02-01T13:43:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/73d1fa9c6a83af17dda6151e4bd9fd252649cd81.zip"
@@ -10867,7 +10867,7 @@
       "state": "uploaded",
       "size": 9011828,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-02-01T14:16:43Z",
       "updated_at": "2020-02-01T14:16:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/603b0609fc667231c17ce39af002397f70b31a7c.zip"
@@ -10903,7 +10903,7 @@
       "state": "uploaded",
       "size": 9011773,
       "digest": null,
-      "download_count": 48,
+      "download_count": 50,
       "created_at": "2020-02-01T14:28:12Z",
       "updated_at": "2020-02-01T14:28:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/21bb432d240341ab1013df3059b426ea70aef4fd.zip"
@@ -10939,7 +10939,7 @@
       "state": "uploaded",
       "size": 9011773,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2020-02-01T14:52:39Z",
       "updated_at": "2020-02-01T14:52:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0bc2f1b7d4f8697b40bfeb9aee302bd8fb8a61bc.zip"
@@ -11047,7 +11047,7 @@
       "state": "uploaded",
       "size": 9036062,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2020-02-04T22:38:28Z",
       "updated_at": "2020-02-04T22:38:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/98861bac7336d535ae100d680497a01e9ad3113a.zip"
@@ -11083,7 +11083,7 @@
       "state": "uploaded",
       "size": 9036908,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2020-02-07T21:33:37Z",
       "updated_at": "2020-02-07T21:33:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f242ed1f9215a0778d1d2e5a78f3c790739281b1.zip"
@@ -11119,7 +11119,7 @@
       "state": "uploaded",
       "size": 9036273,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2020-02-07T21:33:51Z",
       "updated_at": "2020-02-07T21:33:52Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/88d2091f84b93f275e985fdaa0eff6ba03ab48da.zip"
@@ -11191,7 +11191,7 @@
       "state": "uploaded",
       "size": 9037087,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2020-02-08T09:59:49Z",
       "updated_at": "2020-02-08T09:59:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/eb4901599c974ba51d89f820da224512d043d01b.zip"
@@ -11263,7 +11263,7 @@
       "state": "uploaded",
       "size": 9034608,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-02-08T10:53:25Z",
       "updated_at": "2020-02-08T10:53:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9ad4a5ec3f9dd3c66925bf4bfd054d402891934b.zip"
@@ -11299,7 +11299,7 @@
       "state": "uploaded",
       "size": 9034608,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-08T11:01:03Z",
       "updated_at": "2020-02-08T11:01:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/54500360a8c54a3e1bf01e25b0ad144b77117e55.zip"
@@ -11335,7 +11335,7 @@
       "state": "uploaded",
       "size": 9045296,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-02-08T11:15:50Z",
       "updated_at": "2020-02-08T11:15:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fc6e3b50df1997330ec8d711daeb8259524e74d9.zip"
@@ -11371,7 +11371,7 @@
       "state": "uploaded",
       "size": 9045296,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-02-08T11:53:04Z",
       "updated_at": "2020-02-08T11:53:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/200e4d2e22e1d99aebbb3418e8e917b8c75f197d.zip"
@@ -11443,7 +11443,7 @@
       "state": "uploaded",
       "size": 9045293,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-02-08T12:31:57Z",
       "updated_at": "2020-02-08T12:31:57Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ffc8c009aad65e679f1860f75e53d5a1f25698fd.zip"
@@ -11479,7 +11479,7 @@
       "state": "uploaded",
       "size": 9045293,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-02-08T13:02:06Z",
       "updated_at": "2020-02-08T13:02:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4b5fcbf6fb371b8cb2fdd40dfc821db68d5256cb.zip"
@@ -11515,7 +11515,7 @@
       "state": "uploaded",
       "size": 9045475,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2020-02-08T13:41:13Z",
       "updated_at": "2020-02-08T13:41:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/919209b70eda1d829f60c563685e51863b928425.zip"
@@ -11587,7 +11587,7 @@
       "state": "uploaded",
       "size": 9038515,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-02-08T14:22:03Z",
       "updated_at": "2020-02-08T14:22:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e16fa1088e0eba0f7affcc0b2cc87c3cc20c61a1.zip"
@@ -11623,7 +11623,7 @@
       "state": "uploaded",
       "size": 9038515,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-08T14:32:56Z",
       "updated_at": "2020-02-08T14:32:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6c13a721eafecd5e159abf45bbc16445e754562f.zip"
@@ -11659,7 +11659,7 @@
       "state": "uploaded",
       "size": 9038515,
       "digest": null,
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2020-02-08T14:49:24Z",
       "updated_at": "2020-02-08T14:49:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/712869fd35827bbba62ef26369302c1ac46347ca.zip"
@@ -11731,7 +11731,7 @@
       "state": "uploaded",
       "size": 9039025,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2020-02-10T19:39:18Z",
       "updated_at": "2020-02-10T19:39:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7f4c26c2477bbbb315c2ceaa3f076907cbe2cf26.zip"
@@ -11767,7 +11767,7 @@
       "state": "uploaded",
       "size": 9039041,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-02-11T17:22:08Z",
       "updated_at": "2020-02-11T17:22:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c8231975d91261dd8dba1434a27c80ac6164452b.zip"
@@ -11839,7 +11839,7 @@
       "state": "uploaded",
       "size": 9039041,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-02-15T09:59:23Z",
       "updated_at": "2020-02-15T09:59:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4078479d5c64bd48f5e29b7e21fb8d2fe5dee5e8.zip"
@@ -11875,7 +11875,7 @@
       "state": "uploaded",
       "size": 9039041,
       "digest": null,
-      "download_count": 51,
+      "download_count": 54,
       "created_at": "2020-02-15T10:58:09Z",
       "updated_at": "2020-02-15T10:58:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/62135838800f088b7947cbb16a2a9d28d2c90643.zip"
@@ -11983,7 +11983,7 @@
       "state": "uploaded",
       "size": 9039042,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-02-22T09:58:50Z",
       "updated_at": "2020-02-22T09:58:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f38df550db480b28f0f3c82fc8179d66f3a69dab.zip"
@@ -12019,7 +12019,7 @@
       "state": "uploaded",
       "size": 9040144,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-22T10:08:00Z",
       "updated_at": "2020-02-22T10:08:01Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f7d650bbac8f0d1bbe1ad17a419eabfcf71b66ee.zip"
@@ -12055,7 +12055,7 @@
       "state": "uploaded",
       "size": 9040144,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-02-22T10:15:59Z",
       "updated_at": "2020-02-22T10:16:00Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3830fbb908c152887347417f56f70c3210ecbf26.zip"
@@ -12127,7 +12127,7 @@
       "state": "uploaded",
       "size": 9039634,
       "digest": null,
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2020-02-29T09:58:38Z",
       "updated_at": "2020-02-29T09:58:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1912fd2d8d93f389139a6d9d5e970ece1117af07.zip"
@@ -12163,7 +12163,7 @@
       "state": "uploaded",
       "size": 9039670,
       "digest": null,
-      "download_count": 50,
+      "download_count": 53,
       "created_at": "2020-02-29T10:05:20Z",
       "updated_at": "2020-02-29T10:05:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c102b3577a75863a568cb19699b8e4337ba4fff9.zip"
@@ -12235,7 +12235,7 @@
       "state": "uploaded",
       "size": 9314295,
       "digest": null,
-      "download_count": 50,
+      "download_count": 52,
       "created_at": "2020-02-29T10:42:14Z",
       "updated_at": "2020-02-29T10:42:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5e0faf6205f78b17efc97871eb4051a16bd373eb.zip"
@@ -12271,7 +12271,7 @@
       "state": "uploaded",
       "size": 9314260,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2020-02-29T10:49:30Z",
       "updated_at": "2020-02-29T10:49:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/eca7f1d787292950584ea89a55b64329fb05ef4b.zip"
@@ -12307,7 +12307,7 @@
       "state": "uploaded",
       "size": 9314260,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2020-02-29T11:18:39Z",
       "updated_at": "2020-02-29T11:18:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0937b535183748e5a5ed269d667f8418f6986b96.zip"
@@ -12343,7 +12343,7 @@
       "state": "uploaded",
       "size": 9314260,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2020-02-29T11:27:08Z",
       "updated_at": "2020-02-29T11:27:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/dca7c044b6d21700a4be16fe42550170b0e31118.zip"
@@ -12415,7 +12415,7 @@
       "state": "uploaded",
       "size": 9314092,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-02-29T12:10:00Z",
       "updated_at": "2020-02-29T12:10:01Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6e1a25af6b0efe94120c7b4f9d144c1ca9341d44.zip"
@@ -12451,7 +12451,7 @@
       "state": "uploaded",
       "size": 9314092,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-02-29T13:02:30Z",
       "updated_at": "2020-02-29T13:02:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/50fe52bb9f0cf8ddd349a5c3912ec103efef1cb5.zip"
@@ -12487,7 +12487,7 @@
       "state": "uploaded",
       "size": 9314092,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-02-29T14:19:13Z",
       "updated_at": "2020-02-29T14:19:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f847f6036569681f60d58fcc9214fe61f6ce2968.zip"
@@ -12631,7 +12631,7 @@
       "state": "uploaded",
       "size": 6035554,
       "digest": null,
-      "download_count": 48,
+      "download_count": 50,
       "created_at": "2020-03-07T08:49:35Z",
       "updated_at": "2020-03-07T08:49:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f6fe83067edda170e79ab33fb2dcbd8f72ff72e8.zip"
@@ -12703,7 +12703,7 @@
       "state": "uploaded",
       "size": 6693054,
       "digest": null,
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2020-03-07T09:21:21Z",
       "updated_at": "2020-03-07T09:21:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1ee1bea92a46df0b940baf014dec2e17a4785654.zip"
@@ -12739,7 +12739,7 @@
       "state": "uploaded",
       "size": 9321196,
       "digest": null,
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2020-03-07T10:05:38Z",
       "updated_at": "2020-03-07T10:05:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c308d3a7fa83d36255404359a35b7088887a918a.zip"
@@ -12811,7 +12811,7 @@
       "state": "uploaded",
       "size": 9321336,
       "digest": null,
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2020-03-07T10:46:36Z",
       "updated_at": "2020-03-07T10:46:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/917b45af1897708d05023c08cb11c3b1a35d4087.zip"
@@ -12847,7 +12847,7 @@
       "state": "uploaded",
       "size": 9314247,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-03-07T10:50:47Z",
       "updated_at": "2020-03-07T10:50:47Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/128611a764d208a99aa0441af715da9bcf7a2413.zip"
@@ -12955,7 +12955,7 @@
       "state": "uploaded",
       "size": 9315459,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-03-07T12:29:44Z",
       "updated_at": "2020-03-07T12:29:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f9c99e96c5a2ca1a44cbb4cce8f68a6dc68b329f.zip"
@@ -12991,7 +12991,7 @@
       "state": "uploaded",
       "size": 9315459,
       "digest": null,
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2020-03-07T12:37:13Z",
       "updated_at": "2020-03-07T12:37:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5b019caa2587a425c3f537096e0c99d506e439ef.zip"
@@ -13099,7 +13099,7 @@
       "state": "uploaded",
       "size": 9321753,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2020-03-07T13:29:38Z",
       "updated_at": "2020-03-07T13:29:38Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/63db9db91682ea8a5d14fc38f39f537252c91537.zip"
@@ -13171,7 +13171,7 @@
       "state": "uploaded",
       "size": 9386895,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-03-09T22:59:24Z",
       "updated_at": "2020-03-09T22:59:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/12b4d3aeaf9f681d047621ec17ea084ee343667f.zip"
@@ -13207,7 +13207,7 @@
       "state": "uploaded",
       "size": 9387300,
       "digest": null,
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2020-03-11T20:22:29Z",
       "updated_at": "2020-03-11T20:22:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e5f01a09c3af7bb684d7773a73bbb7c8edf30241.zip"
@@ -13279,7 +13279,7 @@
       "state": "uploaded",
       "size": 9405720,
       "digest": null,
-      "download_count": 52,
+      "download_count": 54,
       "created_at": "2020-03-12T20:40:44Z",
       "updated_at": "2020-03-12T20:40:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4f0ef1cfdea69e826c41251deaf4ff6f09d08472.zip"
@@ -13315,7 +13315,7 @@
       "state": "uploaded",
       "size": 33311331,
       "digest": null,
-      "download_count": 60,
+      "download_count": 61,
       "created_at": "2020-03-13T22:46:31Z",
       "updated_at": "2020-03-13T22:46:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8f4f69aa38d0ae168043d9e8cf6a8326602d03e9.zip"
@@ -13351,7 +13351,7 @@
       "state": "uploaded",
       "size": 6928358,
       "digest": null,
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2020-03-14T07:37:16Z",
       "updated_at": "2020-03-14T07:37:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f80d7b198a8a16d03b741b55bff4ad2fc1dd2a27.zip"
@@ -13711,7 +13711,7 @@
       "state": "uploaded",
       "size": 33316813,
       "digest": null,
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2020-03-14T10:45:30Z",
       "updated_at": "2020-03-14T10:45:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9af90ff3cd1ab622feefb0b4c6e0e7fb32d6ef56.zip"
@@ -13855,7 +13855,7 @@
       "state": "uploaded",
       "size": 33324448,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2020-03-14T23:24:59Z",
       "updated_at": "2020-03-14T23:25:00Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7aeeca2b1778e39ec5d6833c0110bd89eb9eb568.zip"
@@ -13999,7 +13999,7 @@
       "state": "uploaded",
       "size": 33375891,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2020-03-18T23:10:17Z",
       "updated_at": "2020-03-18T23:10:18Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/940fdde0dd2812e3726d774d80bf1289ec4db3a6.zip"
@@ -14107,7 +14107,7 @@
       "state": "uploaded",
       "size": 33349799,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2020-03-28T08:43:15Z",
       "updated_at": "2020-03-28T08:43:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5d0bf2bde3bb01290442756baeab6b828aa884ad.zip"
@@ -14251,7 +14251,7 @@
       "state": "uploaded",
       "size": 33402445,
       "digest": null,
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2020-04-01T03:12:11Z",
       "updated_at": "2020-04-01T03:12:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2d7e36540e664e303c920637b2ce01494db83a8f.zip"
@@ -14287,7 +14287,7 @@
       "state": "uploaded",
       "size": 33403978,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2020-04-04T08:50:16Z",
       "updated_at": "2020-04-04T08:50:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/986279d560adb6c905918d0d264401bc155bd7b2.zip"
@@ -14755,7 +14755,7 @@
       "state": "uploaded",
       "size": 33773097,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2020-04-11T10:36:23Z",
       "updated_at": "2020-04-11T10:36:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/75f93e4bc34a7fae1bd62ca879587f13b89267b8.zip"
@@ -15187,7 +15187,7 @@
       "state": "uploaded",
       "size": 33785513,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2020-04-16T17:04:07Z",
       "updated_at": "2020-04-16T17:04:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8a31df8d39155445b25be170f9611f4c5ab6c923.zip"
@@ -15295,7 +15295,7 @@
       "state": "uploaded",
       "size": 33776965,
       "digest": null,
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2020-04-17T21:46:25Z",
       "updated_at": "2020-04-17T21:46:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/040787735ac74913b3288f447b8b35522c8a0e85.zip"
@@ -15835,7 +15835,7 @@
       "state": "uploaded",
       "size": 6229752,
       "digest": null,
-      "download_count": 60,
+      "download_count": 62,
       "created_at": "2020-04-25T11:05:58Z",
       "updated_at": "2020-04-25T11:05:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cfcf35143a9b58a04179f4d2541de7b179fdd415.zip"
@@ -15871,7 +15871,7 @@
       "state": "uploaded",
       "size": 6234580,
       "digest": null,
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2020-04-25T11:07:34Z",
       "updated_at": "2020-04-25T11:07:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a9ed7293bb380eb73495c2adbadd1cfec997ebbe.zip"
@@ -15907,7 +15907,7 @@
       "state": "uploaded",
       "size": 6235484,
       "digest": null,
-      "download_count": 60,
+      "download_count": 62,
       "created_at": "2020-04-25T11:58:18Z",
       "updated_at": "2020-04-25T11:58:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/547cdf567c2ae97d714d51bbf9a146b7b9e23741.zip"
@@ -15979,7 +15979,7 @@
       "state": "uploaded",
       "size": 6238676,
       "digest": null,
-      "download_count": 60,
+      "download_count": 62,
       "created_at": "2020-04-27T18:22:39Z",
       "updated_at": "2020-04-27T18:22:39Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b67e7a46e50fe70c60448050ca421aa0040b1d04.zip"
@@ -16123,7 +16123,7 @@
       "state": "uploaded",
       "size": 33862821,
       "digest": null,
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2020-05-02T08:58:01Z",
       "updated_at": "2020-05-02T08:58:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/35f3ee1ebc46550c28bd210fb70d1f9919a3a0f1.zip"
@@ -16375,7 +16375,7 @@
       "state": "uploaded",
       "size": 33871269,
       "digest": null,
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2020-05-02T11:36:05Z",
       "updated_at": "2020-05-02T11:36:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/bd9f407ebf0f4037c06b8e5637b2d882efb580ac.zip"
@@ -17311,7 +17311,7 @@
       "state": "uploaded",
       "size": 33904770,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-05-16T09:59:57Z",
       "updated_at": "2020-05-16T09:59:58Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4f508184399b15554132c70979874998237d2d7c.zip"
@@ -17635,7 +17635,7 @@
       "state": "uploaded",
       "size": 33905619,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2020-05-16T12:44:26Z",
       "updated_at": "2020-05-16T12:44:27Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/955f1096f475f4e694e6d947c23f3c31d12e07c3.zip"
@@ -17743,7 +17743,7 @@
       "state": "uploaded",
       "size": 34821368,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2020-05-16T13:43:56Z",
       "updated_at": "2020-05-16T13:43:57Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b84f59beb65a717e2dc77c21ed92c6ea6f32ae02.zip"
@@ -17851,7 +17851,7 @@
       "state": "uploaded",
       "size": 34816633,
       "digest": null,
-      "download_count": 47,
+      "download_count": 48,
       "created_at": "2020-05-18T23:47:55Z",
       "updated_at": "2020-05-18T23:47:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ec94ec12432214948ad8e01a2de99593a32d1d61.zip"
@@ -17887,7 +17887,7 @@
       "state": "uploaded",
       "size": 34800247,
       "digest": null,
-      "download_count": 47,
+      "download_count": 48,
       "created_at": "2020-05-19T00:52:18Z",
       "updated_at": "2020-05-19T00:52:19Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/55bc5f597de09a50dd43a196f3bcfb0f066ff8ce.zip"
@@ -17995,7 +17995,7 @@
       "state": "uploaded",
       "size": 6402024,
       "digest": null,
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2020-05-23T09:46:54Z",
       "updated_at": "2020-05-23T09:46:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cc6191af5f63ebe86558c10d1d18505fcdcc7c58.zip"
@@ -18175,7 +18175,7 @@
       "state": "uploaded",
       "size": 34863200,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-05-29T16:23:20Z",
       "updated_at": "2020-05-29T16:23:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f352ca7d66db772be92af7eb487035c8ab200d1f.zip"
@@ -18607,7 +18607,7 @@
       "state": "uploaded",
       "size": 34881812,
       "digest": null,
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2020-06-06T12:34:22Z",
       "updated_at": "2020-06-06T12:34:23Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/83a7172ffb706dc24e1bb6590de77f09f1271f10.zip"
@@ -18643,7 +18643,7 @@
       "state": "uploaded",
       "size": 34887035,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-06-12T22:45:40Z",
       "updated_at": "2020-06-12T22:45:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9dcf66fb036a7ce3214366508be88ece49fd2692.zip"
@@ -18751,7 +18751,7 @@
       "state": "uploaded",
       "size": 34887948,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-06-13T09:56:19Z",
       "updated_at": "2020-06-13T09:56:20Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3e9f5410abb9acba7b04516ca28f10466eae1c83.zip"
@@ -19651,7 +19651,7 @@
       "state": "uploaded",
       "size": 34897154,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-07-04T09:16:13Z",
       "updated_at": "2020-07-04T09:16:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/18e89f7410336303ae0fff7c6e55aadf3578396e.zip"
@@ -19687,7 +19687,7 @@
       "state": "uploaded",
       "size": 34915322,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-07-07T18:19:09Z",
       "updated_at": "2020-07-07T18:19:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2d4732f999bd54f0e649ba51d7f783e4eb23f775.zip"
@@ -19795,7 +19795,7 @@
       "state": "uploaded",
       "size": 35019425,
       "digest": null,
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2020-07-11T10:16:43Z",
       "updated_at": "2020-07-11T10:16:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/27a4c183b6861e91931f67b2a14df7d1ad31d7f7.zip"
@@ -20011,7 +20011,7 @@
       "state": "uploaded",
       "size": 35018219,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-07-11T12:24:10Z",
       "updated_at": "2020-07-11T12:24:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0d90ce6ef4e334611acbd88bc97660172563a4d0.zip"
@@ -20047,7 +20047,7 @@
       "state": "uploaded",
       "size": 35020652,
       "digest": null,
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2020-07-11T12:28:24Z",
       "updated_at": "2020-07-11T12:28:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/60e15af3bc92511094329a6836efadcfbc4bed37.zip"
@@ -20191,7 +20191,7 @@
       "state": "uploaded",
       "size": 35027930,
       "digest": null,
-      "download_count": 47,
+      "download_count": 48,
       "created_at": "2020-07-11T14:06:51Z",
       "updated_at": "2020-07-11T14:06:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4bee6e3f72850bd68537ca28aa07eb956d644ec1.zip"
@@ -20407,7 +20407,7 @@
       "state": "uploaded",
       "size": 35041521,
       "digest": null,
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2020-07-18T09:55:29Z",
       "updated_at": "2020-07-18T09:55:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d8dc8000af1e0c2934209a554c5347bab98239cc.zip"
@@ -20947,7 +20947,7 @@
       "state": "uploaded",
       "size": 34921837,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-07-25T09:26:45Z",
       "updated_at": "2020-07-25T09:26:46Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9a79e0962cad778d4856ae9dc574c245e3d78f90.zip"
@@ -20983,7 +20983,7 @@
       "state": "uploaded",
       "size": 34928945,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-07-25T09:27:30Z",
       "updated_at": "2020-07-25T09:27:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/817bf7e3c30f019ccc8529563e0ac45b992263c8.zip"
@@ -21163,7 +21163,7 @@
       "state": "uploaded",
       "size": 34940145,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-07-27T22:08:53Z",
       "updated_at": "2020-07-27T22:08:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c50ce051da94b424f29fc2e2106f8e4731f76bc1.zip"
@@ -21235,7 +21235,7 @@
       "state": "uploaded",
       "size": 34943070,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-07-27T22:46:40Z",
       "updated_at": "2020-07-27T22:46:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d736e18ce2ca5a37e150757b82429431d8cd5ec8.zip"
@@ -21451,7 +21451,7 @@
       "state": "uploaded",
       "size": 35395749,
       "digest": null,
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2020-07-29T22:45:52Z",
       "updated_at": "2020-07-29T22:45:53Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/15fa682c94ef18e71beee46e77a3a355ab6d1730.zip"
@@ -21847,7 +21847,7 @@
       "state": "uploaded",
       "size": 36119231,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-08-04T22:25:30Z",
       "updated_at": "2020-08-04T22:25:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/904bf9dd4ae4e04b82d303a00d8f877e5f63791b.zip"
@@ -21919,7 +21919,7 @@
       "state": "uploaded",
       "size": 36121558,
       "digest": null,
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2020-08-08T00:40:35Z",
       "updated_at": "2020-08-08T00:40:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8df0336e63a35344c2b87c6ced5d9eeaa0e85b51.zip"
@@ -21991,7 +21991,7 @@
       "state": "uploaded",
       "size": 36116880,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-08-08T08:20:01Z",
       "updated_at": "2020-08-08T08:20:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/36bb01f70ff9e7b9a26d29b09edc8cd7ba2e2a45.zip"
@@ -22315,7 +22315,7 @@
       "state": "uploaded",
       "size": 36357180,
       "digest": null,
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2020-08-19T20:27:10Z",
       "updated_at": "2020-08-19T20:27:11Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4b5414e4c36543792ab2f35763428a180abff6ac.zip"
@@ -22351,7 +22351,7 @@
       "state": "uploaded",
       "size": 36360794,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-08-19T23:41:21Z",
       "updated_at": "2020-08-19T23:41:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d31adaa73c3e2d820158a2d6b9f4d3baf62870a5.zip"
@@ -22567,7 +22567,7 @@
       "state": "uploaded",
       "size": 36354428,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-08-24T23:37:05Z",
       "updated_at": "2020-08-24T23:37:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0af5a015ffbbc30a26dbe5d367cdc53dfde6ee7e.zip"
@@ -22711,7 +22711,7 @@
       "state": "uploaded",
       "size": 36364511,
       "digest": null,
-      "download_count": 46,
+      "download_count": 48,
       "created_at": "2020-08-28T22:36:37Z",
       "updated_at": "2020-08-28T22:36:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d48d9b961052f2453e76fdd95f573c7e3c411861.zip"
@@ -22783,7 +22783,7 @@
       "state": "uploaded",
       "size": 36364427,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-08-29T20:26:44Z",
       "updated_at": "2020-08-29T20:26:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7f20057c5824c1e05469cbdf44236757f8288755.zip"
@@ -22891,7 +22891,7 @@
       "state": "uploaded",
       "size": 36363774,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-09-01T17:31:24Z",
       "updated_at": "2020-09-01T17:31:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/240cb2c3a193988c585380611a549da4e9c759d4.zip"
@@ -22963,7 +22963,7 @@
       "state": "uploaded",
       "size": 38155240,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-09-02T23:15:24Z",
       "updated_at": "2020-09-02T23:15:27Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/efc4098c9985fcb8096ca4cfb434316106ad4b2d.zip"
@@ -23611,7 +23611,7 @@
       "state": "uploaded",
       "size": 37194745,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2020-09-12T21:36:47Z",
       "updated_at": "2020-09-12T21:36:48Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/aeb8a26b6cce682231cca363238a933e2aaa33ea.zip"
@@ -23647,7 +23647,7 @@
       "state": "uploaded",
       "size": 37220442,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-09-14T18:35:22Z",
       "updated_at": "2020-09-14T18:35:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5cdccff15f8f3209e0a715442b457834081af386.zip"
@@ -24043,7 +24043,7 @@
       "state": "uploaded",
       "size": 37217675,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-09-26T13:05:16Z",
       "updated_at": "2020-09-26T13:05:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2ff524f2bae067ae749c0fbe2c4f58b37cadced0.zip"
@@ -24547,7 +24547,7 @@
       "state": "uploaded",
       "size": 36244974,
       "digest": null,
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2020-10-03T19:53:49Z",
       "updated_at": "2020-10-03T19:53:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/72793c7d922ae0a6c7a66fecd353e8b3f9a0ae11.zip"
@@ -24691,7 +24691,7 @@
       "state": "uploaded",
       "size": 36400959,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-10-07T23:43:06Z",
       "updated_at": "2020-10-07T23:43:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/bdf948d5e27af23e1bd4f7c01608a3b82823e31c.zip"
@@ -24943,7 +24943,7 @@
       "state": "uploaded",
       "size": 36599235,
       "digest": null,
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2020-10-26T01:57:05Z",
       "updated_at": "2020-10-26T01:57:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/07508ae6fdd3eea49b11c610fddfe5262d407a41.zip"
@@ -25159,7 +25159,7 @@
       "state": "uploaded",
       "size": 36582550,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2020-10-30T23:16:54Z",
       "updated_at": "2020-10-30T23:16:57Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4c2f58ce577d9c301f9c6fda56b9f891c72ee148.zip"
@@ -25195,7 +25195,7 @@
       "state": "uploaded",
       "size": 36572514,
       "digest": null,
-      "download_count": 42,
+      "download_count": 43,
       "created_at": "2020-10-31T01:46:36Z",
       "updated_at": "2020-10-31T01:46:38Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ce24c9bfcd88cc51e24926c720c95bc826476aac.zip"
@@ -25231,7 +25231,7 @@
       "state": "uploaded",
       "size": 36567932,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2020-10-31T12:38:12Z",
       "updated_at": "2020-10-31T12:38:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fd86e41ec58f5353275f06eeba0e5c2623bb647c.zip"
@@ -25375,7 +25375,7 @@
       "state": "uploaded",
       "size": 36577702,
       "digest": null,
-      "download_count": 42,
+      "download_count": 43,
       "created_at": "2020-10-31T13:47:52Z",
       "updated_at": "2020-10-31T13:47:53Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/28efff97d618f4055cf048890d5960117609f142.zip"
@@ -25663,7 +25663,7 @@
       "state": "uploaded",
       "size": 36802630,
       "digest": null,
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2020-11-07T14:06:12Z",
       "updated_at": "2020-11-07T14:06:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a893471823fb9af504161ea370846a9ef76d0803.zip"
@@ -25771,7 +25771,7 @@
       "state": "uploaded",
       "size": 36803883,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2020-11-07T15:10:32Z",
       "updated_at": "2020-11-07T15:10:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2ce460c00c2f7154d23458da15d88e30e498629b.zip"
@@ -26059,7 +26059,7 @@
       "state": "uploaded",
       "size": 37421613,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2020-11-11T22:35:26Z",
       "updated_at": "2020-11-11T22:35:27Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c47800eb5b9f26404f9578f2097f6b0cfc1a845e.zip"
@@ -26419,7 +26419,7 @@
       "state": "uploaded",
       "size": 37433232,
       "digest": null,
-      "download_count": 42,
+      "download_count": 43,
       "created_at": "2020-11-14T16:05:49Z",
       "updated_at": "2020-11-14T16:05:52Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d69c0306d5b332e2e0fc45a0a341fcf4fea6ffa6.zip"
@@ -26995,7 +26995,7 @@
       "state": "uploaded",
       "size": 1930675,
       "digest": null,
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2020-12-03T21:09:46Z",
       "updated_at": "2020-12-03T21:09:47Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/565cdc8d8d280004f8d2bbbfb2d4c00a20233468.zip"
@@ -27283,7 +27283,7 @@
       "state": "uploaded",
       "size": 36540664,
       "digest": null,
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2020-12-08T22:32:50Z",
       "updated_at": "2020-12-08T22:32:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d7fffdd91c084fada6a95405243e12e7d4c0822a.zip"
@@ -27319,7 +27319,7 @@
       "state": "uploaded",
       "size": 36538921,
       "digest": null,
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2020-12-10T20:24:45Z",
       "updated_at": "2020-12-10T20:24:46Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3a0b1b792f59e9f2bf7cfd57dd662c6bf0b6fd9a.zip"
@@ -27571,7 +27571,7 @@
       "state": "uploaded",
       "size": 35775849,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T01:57:20Z",
       "updated_at": "2020-12-19T01:57:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4d125f5f912a291e015034bd1f6b80a3b32061b0.zip"
@@ -27607,7 +27607,7 @@
       "state": "uploaded",
       "size": 35775155,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T14:30:06Z",
       "updated_at": "2020-12-19T14:30:08Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3eb38e0bfb5cee7df06c9944ed326b1e24edf235.zip"
@@ -27643,7 +27643,7 @@
       "state": "uploaded",
       "size": 35777485,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T14:45:12Z",
       "updated_at": "2020-12-19T14:45:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4f0e212f2a507035c8e2bcd53f565a008ff79c7f.zip"
@@ -27751,7 +27751,7 @@
       "state": "uploaded",
       "size": 35780997,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T15:29:48Z",
       "updated_at": "2020-12-19T15:29:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cdb7a4e5eef0ebed0fef920fef2bb38f27ff13b8.zip"
@@ -27787,7 +27787,7 @@
       "state": "uploaded",
       "size": 35782793,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T16:08:58Z",
       "updated_at": "2020-12-19T16:09:00Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/96a3bd7243b3ab8bb72908f8410bf185d455c655.zip"
@@ -27895,7 +27895,7 @@
       "state": "uploaded",
       "size": 35760765,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-19T16:59:49Z",
       "updated_at": "2020-12-19T16:59:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7a1ad4410c9ae1972604de4378f4468664c3c342.zip"
@@ -27967,7 +27967,7 @@
       "state": "uploaded",
       "size": 36285088,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2020-12-19T17:43:33Z",
       "updated_at": "2020-12-19T17:43:34Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fb79ebb1fe6ced896d6875b95aae59ae6f66380a.zip"
@@ -28363,7 +28363,7 @@
       "state": "uploaded",
       "size": 36236584,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2020-12-26T13:46:04Z",
       "updated_at": "2020-12-26T13:46:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4015cd746d7bf8d29f224218784e9c00800169ad.zip"
@@ -28435,7 +28435,7 @@
       "state": "uploaded",
       "size": 36231156,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2021-01-02T02:14:53Z",
       "updated_at": "2021-01-02T02:14:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3e959c948d6a0d30afae366eb0bf2808e4e38542.zip"
@@ -28651,7 +28651,7 @@
       "state": "uploaded",
       "size": 36237805,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2021-01-05T20:16:34Z",
       "updated_at": "2021-01-05T20:16:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/639073dfd35fe5a466b2861596e014521fa3b56a.zip"
@@ -29011,7 +29011,7 @@
       "state": "uploaded",
       "size": 36236154,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2021-01-09T16:45:45Z",
       "updated_at": "2021-01-09T16:45:46Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0bcca2ad6211d1b4fbb4f313d837207ba2a44331.zip"
@@ -29155,7 +29155,7 @@
       "state": "uploaded",
       "size": 36235670,
       "digest": null,
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2021-01-09T18:19:06Z",
       "updated_at": "2021-01-09T18:19:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/55bca444e5d6a09bdd21dd75f3c4f69bfcc34f37.zip"
@@ -29227,7 +29227,7 @@
       "state": "uploaded",
       "size": 36306560,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2021-01-09T18:36:03Z",
       "updated_at": "2021-01-09T18:36:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f4506be527b6116c3eec99b22b1838cf4406a3a2.zip"
@@ -29263,7 +29263,7 @@
       "state": "uploaded",
       "size": 36307059,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2021-01-09T19:02:43Z",
       "updated_at": "2021-01-09T19:02:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/15ef614a5126696160b4b25ac8c9f930758e8973.zip"
@@ -29299,7 +29299,7 @@
       "state": "uploaded",
       "size": 36304998,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2021-01-09T19:20:49Z",
       "updated_at": "2021-01-09T19:20:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/39c16ee7fc01022cd7cf8fa277c75e2d283d0af4.zip"
@@ -29515,7 +29515,7 @@
       "state": "uploaded",
       "size": 36323194,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-01-22T23:46:36Z",
       "updated_at": "2021-01-22T23:46:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/505c2694a71d3619ffb52f333b6286b6bf9f99d9.zip"
@@ -29875,7 +29875,7 @@
       "state": "uploaded",
       "size": 36329222,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-01-23T16:32:16Z",
       "updated_at": "2021-01-23T16:32:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cb659d3f3167b98fe18990df64cab33efd1b66aa.zip"
@@ -29983,7 +29983,7 @@
       "state": "uploaded",
       "size": 36342997,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-01-23T17:36:42Z",
       "updated_at": "2021-01-23T17:36:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f16f1bda6cba9e2cbb2e4263aa2f41975d97d829.zip"
@@ -30019,7 +30019,7 @@
       "state": "uploaded",
       "size": 36340852,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-01-23T17:57:40Z",
       "updated_at": "2021-01-23T17:57:42Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/67622a3ecfe678f3871eba842c0d5534fc6d22e4.zip"
@@ -30091,7 +30091,7 @@
       "state": "uploaded",
       "size": 36344472,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-01-23T18:28:33Z",
       "updated_at": "2021-01-23T18:28:35Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/8f4f022a03b8fd5a8af45d6d7df2baee26a930af.zip"
@@ -30559,7 +30559,7 @@
       "state": "uploaded",
       "size": 36048749,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-01-30T15:54:01Z",
       "updated_at": "2021-01-30T15:54:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2f5b9f39220a2f7f786d995c1b6b957e4f6ea696.zip"
@@ -31207,7 +31207,7 @@
       "state": "uploaded",
       "size": 37293962,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-02-06T14:52:35Z",
       "updated_at": "2021-02-06T14:52:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ced921240f3c3770ef186eb1a571a9fa3f8c84f0.zip"
@@ -31459,7 +31459,7 @@
       "state": "uploaded",
       "size": 37152639,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2021-02-06T17:29:28Z",
       "updated_at": "2021-02-06T17:29:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/72d271325cb66be75177276e843f531140e95848.zip"
@@ -31675,7 +31675,7 @@
       "state": "uploaded",
       "size": 37184054,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2021-02-13T14:42:00Z",
       "updated_at": "2021-02-13T14:42:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/59d96d3fcf20887ee7c8be0367465c905fe1790b.zip"
@@ -31711,7 +31711,7 @@
       "state": "uploaded",
       "size": 37180984,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-02-13T14:51:28Z",
       "updated_at": "2021-02-13T14:51:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d71f0aa65ecfe9a849bed3587aa4ea8a0288862c.zip"
@@ -31747,7 +31747,7 @@
       "state": "uploaded",
       "size": 37179898,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-02-13T15:25:25Z",
       "updated_at": "2021-02-13T15:25:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b6e1809a140e01ed5924cf4d6affb70f0e58babe.zip"
@@ -31891,7 +31891,7 @@
       "state": "uploaded",
       "size": 37174531,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-02-13T16:54:04Z",
       "updated_at": "2021-02-13T16:54:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f0252c735a74a02b4448e72808bea7bfb24cff82.zip"
@@ -31963,7 +31963,7 @@
       "state": "uploaded",
       "size": 37162971,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-02-13T17:35:16Z",
       "updated_at": "2021-02-13T17:35:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f97cc20856fb50dd56ba49a69f60f2f1a7f11561.zip"
@@ -31999,7 +31999,7 @@
       "state": "uploaded",
       "size": 37167961,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-02-13T17:55:29Z",
       "updated_at": "2021-02-13T17:55:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/990d99bc187ba285822b87f144789b79bafe862a.zip"
@@ -32107,7 +32107,7 @@
       "state": "uploaded",
       "size": 37180263,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-02-17T23:51:15Z",
       "updated_at": "2021-02-17T23:51:16Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2c79ca3b8b6d0897ec852a1baa4b9780d44ac5c2.zip"
@@ -32827,7 +32827,7 @@
       "state": "uploaded",
       "size": 38523411,
       "digest": null,
-      "download_count": 41,
+      "download_count": 42,
       "created_at": "2021-02-24T18:44:43Z",
       "updated_at": "2021-02-24T18:44:44Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/01a9758b9ea0685a191a78f71f7fdc292a103b7f.zip"
@@ -32971,7 +32971,7 @@
       "state": "uploaded",
       "size": 38513558,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-02-27T14:54:36Z",
       "updated_at": "2021-02-27T14:54:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5023166983444a4e9e7d688b000c687f16ac0df9.zip"
@@ -33079,7 +33079,7 @@
       "state": "uploaded",
       "size": 38567399,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-03-05T23:27:49Z",
       "updated_at": "2021-03-05T23:27:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5a8f5d3133954cbfe5360c81319bb328755cce48.zip"
@@ -33115,7 +33115,7 @@
       "state": "uploaded",
       "size": 38563423,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-03-06T02:03:42Z",
       "updated_at": "2021-03-06T02:03:43Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f397200b3f4b51c354911129a7bb2a5083615595.zip"
@@ -33583,7 +33583,7 @@
       "state": "uploaded",
       "size": 38573998,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-03-09T22:02:05Z",
       "updated_at": "2021-03-09T22:02:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4a2b46070f8c1e6e1d98c359b41c3b94a49897ee.zip"
@@ -33619,7 +33619,7 @@
       "state": "uploaded",
       "size": 38557767,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-03-13T02:13:15Z",
       "updated_at": "2021-03-13T02:13:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5e29fe6dfc707f756929d3dffbfb98e9db9eef69.zip"
@@ -33835,7 +33835,7 @@
       "state": "uploaded",
       "size": 38582438,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-03-13T16:11:02Z",
       "updated_at": "2021-03-13T16:11:03Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/83fd5e3b614ba193d0f0903df768be427fca29d3.zip"
@@ -33943,7 +33943,7 @@
       "state": "uploaded",
       "size": 38581460,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-03-13T17:14:47Z",
       "updated_at": "2021-03-13T17:14:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/357eb9a0f3df5a95f2c505a4c3e594de188cd0eb.zip"
@@ -34267,7 +34267,7 @@
       "state": "uploaded",
       "size": 37422121,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-03-20T13:02:53Z",
       "updated_at": "2021-03-20T13:02:54Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3bdd738f0aacb496f5a631f4dd9461bfee45cbd7.zip"
@@ -34375,7 +34375,7 @@
       "state": "uploaded",
       "size": 37479455,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-03-20T13:56:24Z",
       "updated_at": "2021-03-20T13:56:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/27d56baac705b34f4295acf6e0904ae5bb74f93c.zip"
@@ -34591,7 +34591,7 @@
       "state": "uploaded",
       "size": 37473998,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-03-20T16:17:50Z",
       "updated_at": "2021-03-20T16:18:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/cb3e6e182adcec123071d78cb43590e3ecffd7f3.zip"
@@ -34699,7 +34699,7 @@
       "state": "uploaded",
       "size": 37473773,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-03-20T16:40:53Z",
       "updated_at": "2021-03-20T16:40:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/c4cf60aeb9b5b9aaddde88fcbf964197f86d6a52.zip"
@@ -34807,7 +34807,7 @@
       "state": "uploaded",
       "size": 37608993,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-03-26T18:05:09Z",
       "updated_at": "2021-03-26T18:05:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7a3d7a4b71e98dd9159e0319517833cb1a9a3943.zip"
@@ -34843,7 +34843,7 @@
       "state": "uploaded",
       "size": 37609230,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-03-27T01:41:59Z",
       "updated_at": "2021-03-27T01:42:00Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6239b26e0498263415c68befae5b4682dfb32778.zip"
@@ -35095,7 +35095,7 @@
       "state": "uploaded",
       "size": 38771506,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-03-27T15:13:47Z",
       "updated_at": "2021-03-27T15:13:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5bf8d242d8b26e54ed64532b8845b038d9af37f4.zip"
@@ -35203,7 +35203,7 @@
       "state": "uploaded",
       "size": 38769396,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-03-27T16:46:05Z",
       "updated_at": "2021-03-27T16:46:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0ae09c445c3d1ee32dc0d26f0d00693fcbb07a01.zip"
@@ -35563,7 +35563,7 @@
       "state": "uploaded",
       "size": 39309365,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-04-03T14:06:49Z",
       "updated_at": "2021-04-03T14:06:50Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/87cc3228a25568ed5378fce2281d3ac22aabb60b.zip"
@@ -35635,7 +35635,7 @@
       "state": "uploaded",
       "size": 39310406,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-04-03T14:56:48Z",
       "updated_at": "2021-04-03T14:56:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/933966952a7b13c394179411c8f5861ae513d147.zip"
@@ -36679,7 +36679,7 @@
       "state": "uploaded",
       "size": 38788229,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-05-01T13:41:01Z",
       "updated_at": "2021-05-01T13:41:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/5296359be404f68f2f4c9bc42be20239724f5b09.zip"
@@ -37003,7 +37003,7 @@
       "state": "uploaded",
       "size": 38266190,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-05-08T14:50:23Z",
       "updated_at": "2021-05-08T14:50:29Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/41fd3e6b5a4831dc852bccaef77001d6095eac4a.zip"
@@ -37075,7 +37075,7 @@
       "state": "uploaded",
       "size": 38339026,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-05-08T15:35:34Z",
       "updated_at": "2021-05-08T15:35:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/833566cc911a52b470ed83373923ed1ff0f709e3.zip"
@@ -37255,7 +37255,7 @@
       "state": "uploaded",
       "size": 38302024,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-05-15T13:57:11Z",
       "updated_at": "2021-05-15T13:57:12Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/55faeef653c93cb123f0a7b572c6f314f16708f2.zip"
@@ -37651,7 +37651,7 @@
       "state": "uploaded",
       "size": 38649404,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-05-19T21:43:44Z",
       "updated_at": "2021-05-19T21:43:45Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/aef61d4eb364789d03c692c267db656e39b975ce.zip"
@@ -37795,7 +37795,7 @@
       "state": "uploaded",
       "size": 38506654,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-05-20T18:54:51Z",
       "updated_at": "2021-05-20T18:55:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d84294c1451bd8517db019699665937d78d6cc6a.zip"
@@ -38119,7 +38119,7 @@
       "state": "uploaded",
       "size": 39031275,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-05-22T15:37:49Z",
       "updated_at": "2021-05-22T15:37:51Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/e51462852a2002670b53b8d53240423019dcfc0b.zip"
@@ -38155,7 +38155,7 @@
       "state": "uploaded",
       "size": 39031554,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-05-22T16:08:24Z",
       "updated_at": "2021-05-22T16:08:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1ebad79bf9a9d05034da473059d2537eb48cee21.zip"
@@ -38191,7 +38191,7 @@
       "state": "uploaded",
       "size": 39033705,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-05-22T16:27:48Z",
       "updated_at": "2021-05-22T16:27:49Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/1ee167ffcadd983b5dc7e01f4284e3f180a8a710.zip"
@@ -38515,7 +38515,7 @@
       "state": "uploaded",
       "size": 39059270,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2021-05-29T13:26:54Z",
       "updated_at": "2021-05-29T13:26:55Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/b7ff9e81a243d5b44da36181fc7fcf6323a75450.zip"
@@ -38767,7 +38767,7 @@
       "state": "uploaded",
       "size": 40245458,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-05-29T15:43:25Z",
       "updated_at": "2021-05-29T15:43:26Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0d335ca2e21502e91b557dd9f952df81a6b27941.zip"
@@ -38947,7 +38947,7 @@
       "state": "uploaded",
       "size": 39718918,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-06-05T14:34:58Z",
       "updated_at": "2021-06-05T14:34:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/462d0edec5a3866dacb7c6d632223b0667d7ffdc.zip"
@@ -39127,7 +39127,7 @@
       "state": "uploaded",
       "size": 39719204,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-06-05T16:18:16Z",
       "updated_at": "2021-06-05T16:18:17Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f6f67fe9cdeb85ddb73f1b6a6c7687493aceb59f.zip"
@@ -39199,7 +39199,7 @@
       "state": "uploaded",
       "size": 39719295,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-06-05T17:34:07Z",
       "updated_at": "2021-06-05T17:34:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/98086fea2f9c30d89ddfb381897918aff9cc51a3.zip"
@@ -39235,7 +39235,7 @@
       "state": "uploaded",
       "size": 39873600,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-06-07T23:51:55Z",
       "updated_at": "2021-06-07T23:51:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/6dac6c694ba2fd575eb2177349beaae4311600d3.zip"
@@ -39847,7 +39847,7 @@
       "state": "uploaded",
       "size": 40481628,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-06-19T14:18:10Z",
       "updated_at": "2021-06-19T14:18:11Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/3d3377c04cbaa2bbb9655cff5e9062de4f7e736c.zip"
@@ -40279,7 +40279,7 @@
       "state": "uploaded",
       "size": 40487089,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-06-29T17:12:30Z",
       "updated_at": "2021-06-29T17:12:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d64010c7f53c45b11bf02e704baaf1cc61b5ed28.zip"
@@ -40495,7 +40495,7 @@
       "state": "uploaded",
       "size": 39962200,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-07-01T14:37:36Z",
       "updated_at": "2021-07-01T14:37:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ca8bffbb01873c1342f8e00167e59c31b0e00fe9.zip"
@@ -40927,7 +40927,7 @@
       "state": "uploaded",
       "size": 39959725,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2021-08-01T14:07:24Z",
       "updated_at": "2021-08-01T14:07:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f3a11875444ad05679dc67dcebe93aaf94b5c600.zip"
@@ -41035,7 +41035,7 @@
       "state": "uploaded",
       "size": 39955686,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-08-01T15:26:00Z",
       "updated_at": "2021-08-01T15:26:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2ec2cef414ab42fcbaa54e8671e65e58780fe8e0.zip"
@@ -41071,7 +41071,7 @@
       "state": "uploaded",
       "size": 39956593,
       "digest": null,
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2021-08-03T20:34:20Z",
       "updated_at": "2021-08-03T20:34:21Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9253978337228a09a57b08eb6722c37d93dbb865.zip"
@@ -41395,7 +41395,7 @@
       "state": "uploaded",
       "size": 36608624,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-09-30T00:23:36Z",
       "updated_at": "2021-09-30T00:23:37Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9c6021e697e41303b9c96ff4d3ff2ba15e5a4d39.zip"
@@ -42007,7 +42007,7 @@
       "state": "uploaded",
       "size": 19957340,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-09-30T18:16:09Z",
       "updated_at": "2021-09-30T18:16:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/73a901b6cbeb2a6a3b9178e306405221302fa6fd.zip"
@@ -42151,7 +42151,7 @@
       "state": "uploaded",
       "size": 19944528,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-09-30T18:54:29Z",
       "updated_at": "2021-09-30T18:54:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/35ea7e04fe5ec107782b45b8de850058cf96f56a.zip"
@@ -42223,7 +42223,7 @@
       "state": "uploaded",
       "size": 19949652,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-09-30T18:57:59Z",
       "updated_at": "2021-09-30T18:58:00Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/79d1009b025d3be5b2ea78314e4ef4f57dab47d7.zip"
@@ -42331,7 +42331,7 @@
       "state": "uploaded",
       "size": 19952023,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-09-30T19:18:08Z",
       "updated_at": "2021-09-30T19:18:09Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/989e65efd2aa57a676c6de33dd10372da2dbf3c7.zip"
@@ -42763,7 +42763,7 @@
       "state": "uploaded",
       "size": 8496735,
       "digest": null,
-      "download_count": 36,
+      "download_count": 38,
       "created_at": "2021-10-05T02:09:22Z",
       "updated_at": "2021-10-05T02:09:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/dc3abf320471bb6bde734fe56acaea3be3ebfab6.zip"
@@ -42907,7 +42907,7 @@
       "state": "uploaded",
       "size": 42305826,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2021-10-05T16:55:55Z",
       "updated_at": "2021-10-05T16:55:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a50881290ea76774c6fb294d7d38fa67bd983898.zip"
@@ -43051,7 +43051,7 @@
       "state": "uploaded",
       "size": 34019251,
       "digest": null,
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2021-10-05T22:40:38Z",
       "updated_at": "2021-10-05T22:40:40Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2d60bc97adb2ccbd608247d7083c2a3486832895.zip"
@@ -43627,7 +43627,7 @@
       "state": "uploaded",
       "size": 2387503,
       "digest": null,
-      "download_count": 41,
+      "download_count": 43,
       "created_at": "2021-10-29T01:20:13Z",
       "updated_at": "2021-10-29T01:20:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2bb34e188aa7fa4666f1ab3c758fb0e56ec7a3eb.zip"
@@ -43699,7 +43699,7 @@
       "state": "uploaded",
       "size": 2386759,
       "digest": null,
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2021-10-29T22:18:22Z",
       "updated_at": "2021-10-29T22:18:22Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/88f37936050c6b0241aad5fc9ce1090216f96e93.zip"
@@ -43771,7 +43771,7 @@
       "state": "uploaded",
       "size": 34140465,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2021-11-01T19:41:55Z",
       "updated_at": "2021-11-01T19:41:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f08700416e4a1315fff3b4767e738f4ab2f07009.zip"
@@ -43987,7 +43987,7 @@
       "state": "uploaded",
       "size": 34139637,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-11-01T21:36:08Z",
       "updated_at": "2021-11-01T21:36:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7173d6721d1cbca66347a5040c0b81db8b01f993.zip"
@@ -44095,7 +44095,7 @@
       "state": "uploaded",
       "size": 34139340,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2021-11-01T22:13:07Z",
       "updated_at": "2021-11-01T22:13:07Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/dd0b866b804bc3aadbead40ca0b2c782b0154d20.zip"
@@ -44311,7 +44311,7 @@
       "state": "uploaded",
       "size": 34153775,
       "digest": null,
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2021-11-04T17:21:03Z",
       "updated_at": "2021-11-04T17:21:05Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a804c6b0328bcdf20af24c44f3e3e389c1bc5563.zip"
@@ -44779,7 +44779,7 @@
       "state": "uploaded",
       "size": 34191329,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-11-15T21:04:40Z",
       "updated_at": "2021-11-15T21:04:42Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/df47095f6c2423f24ebfc36f4199eb4294013b71.zip"
@@ -45067,7 +45067,7 @@
       "state": "uploaded",
       "size": 34238760,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2021-12-03T23:08:57Z",
       "updated_at": "2021-12-03T23:08:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/430960b8a6fa2213f5b4b0ce4ba7b8a67f5ef847.zip"
@@ -45319,7 +45319,7 @@
       "state": "uploaded",
       "size": 34241705,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-12-04T03:24:32Z",
       "updated_at": "2021-12-04T03:24:33Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9122763c73f27c7e97f5ed9826432399c53ef7b6.zip"
@@ -45355,7 +45355,7 @@
       "state": "uploaded",
       "size": 34244253,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-12-04T03:32:27Z",
       "updated_at": "2021-12-04T03:32:30Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9e78028595dfa140a7c6b44f2381175a516421d1.zip"
@@ -45715,7 +45715,7 @@
       "state": "uploaded",
       "size": 34236604,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2021-12-16T23:20:26Z",
       "updated_at": "2021-12-16T23:20:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a85ece50f5417faa1308780ef6a584e27cad345b.zip"
@@ -45895,7 +45895,7 @@
       "state": "uploaded",
       "size": 34227465,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2021-12-17T00:53:01Z",
       "updated_at": "2021-12-17T00:53:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/fc347d083fa66247a3d9f6ebd985de433a67f81e.zip"
@@ -45931,7 +45931,7 @@
       "state": "uploaded",
       "size": 34229542,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-12-17T01:36:34Z",
       "updated_at": "2021-12-17T01:36:36Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/083f63a629a5cb77482adefc95e6f046f2ce910e.zip"
@@ -46039,7 +46039,7 @@
       "state": "uploaded",
       "size": 34248503,
       "digest": null,
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2021-12-17T02:25:13Z",
       "updated_at": "2021-12-17T02:25:15Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ff7bd8b871ed1b80c16dbf7bf4b8f52974dddad6.zip"
@@ -46111,7 +46111,7 @@
       "state": "uploaded",
       "size": 34254441,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2021-12-17T23:00:23Z",
       "updated_at": "2021-12-17T23:00:25Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/717613bbfdd1289e9a3273a566a483d090619886.zip"
@@ -46291,7 +46291,7 @@
       "state": "uploaded",
       "size": 34261026,
       "digest": null,
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2022-01-03T22:01:05Z",
       "updated_at": "2022-01-03T22:01:06Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/2572edccd31dcef6be686824c2e10e9e83f6092e.zip"
@@ -46399,7 +46399,7 @@
       "state": "uploaded",
       "size": 34261634,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-01-03T22:12:26Z",
       "updated_at": "2022-01-03T22:12:28Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/274423676d585f4cbdf9c5552ebb8ac57a67ef4c.zip"
@@ -46471,7 +46471,7 @@
       "state": "uploaded",
       "size": 34261748,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-01-03T23:13:13Z",
       "updated_at": "2022-01-03T23:13:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/ae37b5c9777d0ec96cb9aa5411ba22ebf6bfadfc.zip"
@@ -46975,7 +46975,7 @@
       "state": "uploaded",
       "size": 34277943,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-01-24T18:59:58Z",
       "updated_at": "2022-01-24T19:00:04Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0c1110f7348312725a22357d2bbe53829e32f0ca.zip"
@@ -47047,7 +47047,7 @@
       "state": "uploaded",
       "size": 34279710,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-01-24T19:10:57Z",
       "updated_at": "2022-01-24T19:10:59Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/48118224bfdf5110d6685e17770bf0a4c0aa546a.zip"
@@ -47155,7 +47155,7 @@
       "state": "uploaded",
       "size": 34282977,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-02-02T18:22:51Z",
       "updated_at": "2022-02-02T18:22:53Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/81374a59d146f7070e0f2de83ee406c15590fb24.zip"
@@ -47191,7 +47191,7 @@
       "state": "uploaded",
       "size": 34280687,
       "digest": null,
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2022-02-02T18:24:00Z",
       "updated_at": "2022-02-02T18:24:02Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/d70e70f9c167c066fe67d30a825d330112c4ce73.zip"
@@ -47227,7 +47227,7 @@
       "state": "uploaded",
       "size": 34280740,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-02-02T18:31:54Z",
       "updated_at": "2022-02-02T18:31:56Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/874bc8ee8d5937ee3cc6ff979284a2d57e2f1c6f.zip"
@@ -47263,7 +47263,7 @@
       "state": "uploaded",
       "size": 34282596,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-02-02T19:06:45Z",
       "updated_at": "2022-02-02T19:06:47Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/7e040ece4d4d599231aae77d89ff87392dccb21f.zip"
@@ -47335,7 +47335,7 @@
       "state": "uploaded",
       "size": 34281729,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-02-02T19:41:29Z",
       "updated_at": "2022-02-02T19:41:31Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/f158a780a5fefc85fd1ff46cc632221b401724ac.zip"
@@ -47587,7 +47587,7 @@
       "state": "uploaded",
       "size": 34290558,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2022-02-16T00:26:23Z",
       "updated_at": "2022-02-16T00:26:24Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/0163606041bb33c48b3688fdc502022fca7eb796.zip"
@@ -47623,7 +47623,7 @@
       "state": "uploaded",
       "size": 34289710,
       "digest": null,
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2022-02-16T00:29:40Z",
       "updated_at": "2022-02-16T00:29:41Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/9d8d50d943dff6ea5c3ff9d59459bb83f2647d21.zip"
@@ -47695,7 +47695,7 @@
       "state": "uploaded",
       "size": 34331799,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2022-02-16T20:23:12Z",
       "updated_at": "2022-02-16T20:23:13Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/4bcc454b4d6481ed1d74922fbfc6b913f9c36f82.zip"
@@ -47767,7 +47767,7 @@
       "state": "uploaded",
       "size": 34358592,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2022-02-16T23:38:13Z",
       "updated_at": "2022-02-16T23:38:14Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/eae78fab36ea20055015fa8ef2e6bc4b5287363d.zip"
@@ -47911,7 +47911,7 @@
       "state": "uploaded",
       "size": 34372566,
       "digest": null,
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2022-02-17T20:01:28Z",
       "updated_at": "2022-02-17T20:01:32Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/03db0a2b4dc747e6084718d3f721a7bec0b764cc.zip"
@@ -48091,7 +48091,7 @@
       "state": "uploaded",
       "size": 35033622,
       "digest": null,
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2022-02-23T22:44:09Z",
       "updated_at": "2022-02-23T22:44:10Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/42c1b4dc47dfd8752429930f2980cc127a9d973d.zip"
