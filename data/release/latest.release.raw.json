@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5718272,
       "digest": null,
-      "download_count": 76,
+      "download_count": 78,
       "created_at": "2019-10-03T01:24:41Z",
       "updated_at": "2019-10-03T01:24:42Z",
       "browser_download_url": "https://github.com/webhintio/hint/releases/download/dist/a2bb97db29ed6e436dc7757b87bc227fa87edffa.zip"
