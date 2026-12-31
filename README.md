@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,704 · **Forks**: 827 · **Open issues**: 1,891 · **Contributors**: 101
+- **Stars**: 3,704 · **Forks**: 827 · **Open issues**: 1,890 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 954 · **Merged PRs**: 2582 · **Open PRs**: 159 · **Closed issues**: 1519 · **Open issues**: 372 · **Commits**: 6373
+- **Releases**: 954 · **Merged PRs**: 2582 · **Open PRs**: 159 · **Closed issues**: 1519 · **Open issues**: 371 · **Commits**: 6373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 1 | 3 | 0 | 4 | 1 |
-| 360d | 2026-01-04 | 0 | 1 | 5 | 1 | 25 | 1 |
-| last720d | 2025-01-09 | 0 | 1 | 22 | 6 | 50 | 1 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 1 | 3 | 0 | 4 | 1 |
+| 360d | 2026-01-05 | 0 | 1 | 5 | 1 | 24 | 1 |
+| last720d | 2025-01-10 | 0 | 1 | 22 | 6 | 49 | 1 |
 
 ## Release assets
 
@@ -1415,4 +1415,4 @@ Install metadata for hint lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:17Z._
